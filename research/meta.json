@@ -1,32 +1,32 @@
 {
-  "updated": "2026-11-15",
-  "game_version": "1.03.5 (hotfix 2026-03-31); ultimo bilanciamento 1.03.2 (2026-01-15). Nessuna patch successiva (Steam News API e wiki.gg controllati il 2026-11-15).",
+  "updated": "2026-12-15",
+  "game_version": "1.03.5 (hotfix 2026-03-31); ultimo bilanciamento 1.03.2 / regolamento 1.03.4 (2026-01-15). Nessuna patch successiva (Steam News API, wiki.gg, Fextralife e Bandai Namco controllati il 2026-12-15).",
   "changes": [
     {
-      "it": "Nessuna nuova patch dopo la 1.03.5: data/ non cambia. Nessuna nuova tier list in solitaria dopo il 25/10; nessun personaggio cambia tier. Le novità vengono da discussioni Steam di fine ottobre-novembre 2026 e da modifiche minori a wiki.gg (10/11).",
-      "en": "No new patch after 1.03.5: data/ unchanged. No new solo tier list since 10/25; no character changes tier. Updates come from late Oct-Nov 2026 Steam threads and minor wiki.gg edits (11/10)."
+      "it": "Nessuna nuova patch dopo la 1.03.5: data/ non cambia. La \"1.03.4\" citata da alcuni siti è la versione di regolamento della 1.03.2, non una patch separata. Nessun personaggio cambia tier e nessun voto cambia.",
+      "en": "No new patch after 1.03.5: data/ unchanged. The \"1.03.4\" some sites cite is 1.03.2's regulation version, not a separate patch. No character changes tier and no score changes."
     },
     {
-      "it": "Aggiunti: \"Attack power increased for each Night Invader defeated\" tra le profonde di Guardiano e Occhio di ferro (A, voto 5 invariato); \"[Ironeye] Improved Vigor and Strength, Reduced Dexterity\" (B, voto 2→3).",
-      "en": "Added: \"Attack power increased for each Night Invader defeated\" to Guardian and Ironeye deep effects (A, score 5 unchanged); \"[Ironeye] Improved Vigor and Strength, Reduced Dexterity\" (B, score 2→3)."
+      "it": "Aggiunti (tier C, di nicchia): \"Dormant Power Helps Discover Reapers\" per la Duchessa (build Falce aureolata + doppi Equilibratori, ancora la più usata in Profondità 5 su Steam, ma in gruppo) e \"Improved Roar & Breath Attacks\" per la Solitaria (soffi del drago). Per il Predone aggiunti i grandi archi (B) come arma di riserva contro Libra e Adel.",
+      "en": "Added (tier C, niche): \"Dormant Power Helps Discover Reapers\" for Duchess (Halo Scythe + double Balancers build, still the most-used Depth 5 build on Steam, but co-op) and \"Improved Roar & Breath Attacks\" for Recluse (dragon breaths). Greatbows (B) added for Raider as a backup ranged option against Libra and Adel."
     },
     {
-      "it": "Corretti i testi: cura del Giustiziere (si attiva guarendo da un'alterazione, confermato da wiki.gg e Fextralife), riduzione PA dell'Erudito (cumulo per livello non confermato), \"Successive Attacks Boost Attack Power\" della Becchina (valori della Collana di vetro), scoppio di veleno di Occhio di ferro, Pestone brinoso (Selvaggio) e Falce aureolata (Duchessa). Nuova regola: tra reliquie in conflitto vale quella più a sinistra.",
-      "en": "Text fixes: Executor heal (triggers on ailment recovery, confirmed by wiki.gg and Fextralife), Scholar FP reduction (per-tier stacking unconfirmed), Undertaker \"Successive Attacks Boost Attack Power\" (Glass Necklace values), Ironeye poison burst, Hoarfrost Stomp (Wylder) and Halo Scythe (Duchess). New rule: when relics clash, the left-most one wins."
+      "it": "Testi aggiornati: Riproposizione con pugnale della Duchessa (disaccordo su Steam, nota per la solitaria), riassunto del Predone (ottimo contro gli Equilibratori in Notte profonda, fatica contro Libra), passivo \"Calo del danno dei proiettili ridotto\" di Occhio di ferro (forse non si somma con se stesso, una sola fonte).",
+      "en": "Text updates: Duchess dagger Restage (Steam disagreement, solo note), Raider summary (great into Everdark Balancers, struggles into Libra), Ironeye passive \"Projectile Damage Drop-Off Reduced\" (may not stack with itself, single source)."
     }
   ],
   "gaps": [
     {
-      "it": "Reddit bloccato, YouTube con captcha (solo titoli), Game8 pagine vuote, Mobalytics, Vulkk e thefilibusterblog 403; TikTok non leggibile. Molte guide Steam risultano rimosse.",
-      "en": "Reddit blocked, YouTube captcha (titles only), Game8 empty pages, Mobalytics, Vulkk and thefilibusterblog 403; TikTok not readable. Many Steam guides have been removed."
+      "it": "Reddit bloccato (anche old.reddit), YouTube solo titoli e descrizioni (trascrizioni non lette), Game8, SteamDB, Deltia's e Mobalytics 403; TikTok non leggibile. Diverse guide Steam (Huge Recluse Guide, Executor DoN, Weapon Passives) risultano rimosse o visibili solo all'autore.",
+      "en": "Reddit blocked (old.reddit too), YouTube titles and descriptions only (transcripts not read), Game8, SteamDB, Deltia's and Mobalytics 403; TikTok not readable. Several Steam guides (Huge Recluse Guide, Executor DoN, Weapon Passives) are removed or author-only."
     },
     {
-      "it": "Le novità vengono da poche discussioni Steam, spesso di gioco in gruppo: non verificate in solitaria. LFCarry (2/11/2026) mette la Becchina in S e l'Erudito in C, ma solo per il gioco in tre. La build a tre stati della Becchina (Dregs + Miasma + Saggio) è vista solo in un'anteprima di ricerca: non aggiunta.",
-      "en": "Updates come from a few Steam threads, often about co-op: not verified solo. LFCarry (2026-11-02) rates Undertaker S and Scholar C, but only for 3-player. The Undertaker triple-status build (Dregs + Miasma + Wise) was seen only in a search snippet: not added."
+      "it": "Pochissime novità dopo il 15/11: solo discussioni Steam (spesso in gruppo) e due video. Unica nuova tier list: PropelRC (22/11), debole (solo 8 personaggi base, ignora le patch), conferma l'Erudito in C. Non adottato: Switchblade dice che i bonus fissi a PV/PA massimi non si sommano tra slot (fonte unica, contraddice wiki.gg).",
+      "en": "Very little new since 11/15: only Steam threads (often co-op) and two videos. Only new tier list: PropelRC (11/22), weak (only 8 base characters, ignores patches), confirms Scholar at C. Not adopted: Switchblade says flat Max HP/FP bonuses don't stack across slots (single source, contradicts wiki.gg)."
     },
     {
-      "it": "Disaccordi aperti: tier in solitaria di Guardiano (A/B), Erudito (B/C), Becchina (A/B/C) e Selvaggio (S/A); Switchblade consiglia di non usare \"[Ironeye] Extends duration of weak point\" senza alleati (qui resta S) e indica il Grande arco del leone come arma principale; scalatura dello scoppio di veleno di Occhio di ferro non testata. Fonti inaffidabili usate solo per confronto: Switchblade, findingdulcinea (titolo \"novembre 2026\" ma contenuti del 2025), lootlore.online.",
-      "en": "Open disagreements: solo tier for Guardian (A/B), Scholar (B/C), Undertaker (A/B/C) and Wylder (S/A); Switchblade advises dropping \"[Ironeye] Extends duration of weak point\" without allies (kept S here) and names Lion Greatbow as main weapon; Ironeye poison burst scaling untested. Unreliable sources used only for comparison: Switchblade, findingdulcinea (\"November 2026\" title but 2025 content), lootlore.online."
+      "it": "Disaccordi aperti: tier in solitaria di Guardiano (A/B), Erudito (B/C), Becchina (A/B/C), Selvaggio (S/A) e Giustiziere (S/A); valore di \"Improved Roar & Breath Attacks\" (+15% o +20%); cumulo per livello della riduzione PA dell'Erudito; scalatura del veleno di Occhio di ferro non testata.",
+      "en": "Open disagreements: solo tier for Guardian (A/B), Scholar (B/C), Undertaker (A/B/C), Wylder (S/A) and Executor (S/A); value of \"Improved Roar & Breath Attacks\" (+15% or +20%); Scholar FP reduction per-tier stacking; Ironeye poison scaling untested."
     }
   ],
   "sources": [
@@ -155,6 +155,19 @@
     {"title": "Steam: revenant's claw (nov. 2026)", "url": "https://steamcommunity.com/app/2622380/discussions/0/574932530844729614/"},
     {"title": "Switchblade Gaming: Healing guide", "url": "https://www.switchbladegaming.com/elden-ring-nightreign/healing-guide/"},
     {"title": "Switchblade Gaming: Crucible Beast guide", "url": "https://www.switchbladegaming.com/elden-ring-nightreign/crucible-beast-guide/"},
-    {"title": "Switchblade Gaming: Revenant guide", "url": "https://www.switchbladegaming.com/elden-ring-nightreign/revenant-guide/"}
+    {"title": "Switchblade Gaming: Revenant guide", "url": "https://www.switchbladegaming.com/elden-ring-nightreign/revenant-guide/"},
+    {"title": "Steam News API: Nightreign (nessuna patch dopo 1.03.5, controllato 2026-12-15)", "url": "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=2622380&count=15"},
+    {"title": "Bandai Namco: Nightreign news", "url": "https://www.bandainamcoent.com/games/nightreign"},
+    {"title": "PropelRC: Nightreign tier list (2026-11-22)", "url": "https://www.propelrc.com/?p=135669"},
+    {"title": "Steam: Restage Duchess Advice (nov. 2026)", "url": "https://steamcommunity.com/app/2622380/discussions/0/574932789910108838/"},
+    {"title": "Steam: dormant power helps discover reapers (nov. 2026)", "url": "https://steamcommunity.com/app/2622380/discussions/0/573807265645137871/"},
+    {"title": "Steam: Is ED libra even possible DON 5? (dic. 2026)", "url": "https://steamcommunity.com/app/2622380/discussions/0/573808570136714867/"},
+    {"title": "Steam: Raider dormant colossal / vs Undertaker (dic. 2026)", "url": "https://steamcommunity.com/app/2622380/discussions/0/574935109713667762/"},
+    {"title": "Steam: Red formidables (dic. 2026)", "url": "https://steamcommunity.com/app/2622380/discussions/0/574934781721353928/"},
+    {"title": "Steam: DON 4+ tips (Guardian)", "url": "https://steamcommunity.com/app/2622380/discussions/0/573808248245736847/"},
+    {"title": "Steam: Executor Rolling attacks (dic. 2026)", "url": "https://steamcommunity.com/app/2622380/discussions/0/574934781721408437/"},
+    {"title": "YouTube: NerfLordMykie, Raider Makes Everdark Balancers EASY MODE (2026-12)", "url": "https://www.youtube.com/watch?v=HWxPVIHUeN4"},
+    {"title": "YouTube: Puff Dragon, Raider - Best Relics and How to Play (2026-12)", "url": "https://www.youtube.com/watch?v=SGQyOhKOWqM"},
+    {"title": "Mobalytics: Dormant powers", "url": "https://mobalytics.gg/elden-ring-nightreign/wiki/dormant-powers"}
   ]
 }

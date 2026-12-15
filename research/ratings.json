@@ -4,7 +4,7 @@
     "Aggiornato ogni due settimane dalla ricerca automatica (vedi research/ROUTINE.md). Per i voti personali usa",
     "%APPDATA%\\NightreignRelicHelper\\my_ratings.json (stesso formato), che ha la precedenza e non viene mai sovrascritto.",
     "Ogni regola cerca un'espressione regolare nel nome inglese ('match_en') o italiano ('match'); vale la PRIMA che corrisponde.",
-    "'solo_score' è il voto usato quando si gioca in solitaria. Fonte: ricerca del 2026-11-15, patch 1.03.2 + hotfix 1.03.5."
+    "'solo_score' è il voto usato quando si gioca in solitaria. Fonte: ricerca del 2026-12-15, patch 1.03.2 + hotfix 1.03.5."
   ],
   "default_score": 2,
   "default_curse": -1,
