@@ -99,7 +99,43 @@ def main():
         share = len(unknown) / max(names, 1)
         (errors if share > MAX_UNKNOWN_SHARE else warnings).append(
             f"{len(unknown)}/{names} nomi di effetto non trovati in data/effects.json:\n  " + "\n  ".join(unknown))
+    check_unlocks()
     return report()
+
+
+def check_unlocks():
+    data = load("unlocks.json")
+    if data is None:
+        return
+    relic_names = {r["name_en"] for r in json.loads((ROOT / "data" / "relics.json").read_text(encoding="utf-8")).values()}
+    source_ids = {s.get("id") for s in data.get("sources", [])}
+    ids, missing_relics = set(), []
+    if not data.get("categories"):
+        errors.append("unlocks.json: nessuna categoria")
+    for c in data.get("categories", []):
+        bilingual(c.get("name"), f"unlocks {c.get('id')}.name")
+        for g in c.get("groups", []):
+            bilingual(g.get("name"), f"unlocks {c.get('id')} gruppo")
+            for it in g.get("items", []):
+                where = f"unlocks {it.get('id')}"
+                if not it.get("id") or it["id"] in ids:
+                    errors.append(f"{where}: id mancante o ripetuto")
+                ids.add(it.get("id"))
+                bilingual(it.get("name"), f"{where}.name")
+                if not it.get("steps"):
+                    errors.append(f"{where}: nessun passo")
+                for i, s in enumerate(it.get("steps", [])):
+                    bilingual(s, f"{where}.steps[{i}]")
+                if it.get("confidence") not in {"high", "medium", "low"}:
+                    errors.append(f"{where}: 'confidence' non valida")
+                if it.get("relic") and it["relic"] not in relic_names:
+                    missing_relics.append(f"{where}: {it['relic']}")
+                for s in it.get("sources", []):
+                    if s not in source_ids:
+                        errors.append(f"{where}: fonte {s} non elencata")
+    if missing_relics:
+        warnings.append("reliquie non trovate in data/relics.json (non verranno spuntate da sole):\n  "
+                        + "\n  ".join(missing_relics))
 
 
 def report():

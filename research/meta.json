@@ -1,7 +1,11 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-17",
   "game_version": "1.03.5 (hotfix 2026-03-31); ultimo bilanciamento 1.03.2 / regolamento 1.03.4 (2026-01-15). Nessuna patch successiva (Steam News API, wiki.gg, Fextralife e Bandai Namco controllati il 2026-12-15).",
   "changes": [
+    {
+      "it": "Nuova pagina Sblocchi: personaggi, missioni dei ricordi capitolo per capitolo, calici, reliquie uniche, abiti, gesti e modalità, con i passi per ottenerli (250 voci, 41 fonti).",
+      "en": "New Unlocks page: characters, remembrance quests chapter by chapter, vessels, unique relics, garb, gestures and modes, with steps to get them (250 entries, 41 sources)."
+    },
     {
       "it": "Nessuna nuova patch dopo la 1.03.5: data/ non cambia. La \"1.03.4\" citata da alcuni siti è la versione di regolamento della 1.03.2, non una patch separata. Nessun personaggio cambia tier e nessun voto cambia.",
       "en": "No new patch after 1.03.5: data/ unchanged. The \"1.03.4\" some sites cite is 1.03.2's regulation version, not a separate patch. No character changes tier and no score changes."
@@ -30,144 +34,561 @@
     }
   ],
   "sources": [
-    {"title": "Bandai Namco: patch notes 1.03.2", "url": "https://en.bandainamcoent.eu/elden-ring/news/elden-ring-nightreign-patch-notes-version-1032"},
-    {"title": "Fextralife: Patch Notes", "url": "https://eldenringnightreign.wiki.fextralife.com/Patch_Notes"},
-    {"title": "Fextralife: Relic Effects", "url": "https://eldenringnightreign.wiki.fextralife.com/Relic+Effects"},
-    {"title": "Fextralife: Depths Relics", "url": "https://eldenringnightreign.wiki.fextralife.com/Depths+Relics"},
-    {"title": "Eldenpedia (wiki.gg): Nightreign Relics", "url": "https://eldenring.wiki.gg/wiki/Nightreign:Relics"},
-    {"title": "wiki.gg: Wylder", "url": "https://eldenring.wiki.gg/wiki/Nightreign:Wylder"},
-    {"title": "wiki.gg: Guardian", "url": "https://eldenring.wiki.gg/wiki/Nightreign:Guardian"},
-    {"title": "wiki.gg: Ironeye", "url": "https://eldenring.wiki.gg/wiki/Nightreign:Ironeye"},
-    {"title": "wiki.gg: Duchess", "url": "https://eldenring.wiki.gg/wiki/Nightreign:Duchess"},
-    {"title": "wiki.gg: Raider", "url": "https://eldenring.wiki.gg/wiki/Nightreign:Raider"},
-    {"title": "wiki.gg: Revenant", "url": "https://eldenring.wiki.gg/wiki/Nightreign:Revenant"},
-    {"title": "wiki.gg: Recluse", "url": "https://eldenring.wiki.gg/wiki/Nightreign:Recluse"},
-    {"title": "wiki.gg: Executor", "url": "https://eldenring.wiki.gg/wiki/Nightreign:Executor"},
-    {"title": "wiki.gg: Scholar", "url": "https://eldenring.wiki.gg/wiki/Nightreign:Scholar"},
-    {"title": "wiki.gg: Undertaker", "url": "https://eldenring.wiki.gg/wiki/Nightreign:Undertaker"},
-    {"title": "Switchblade Gaming: Relics tier list (1.03.2)", "url": "https://www.switchbladegaming.com/elden-ring-nightreign/best-relics-tier-list/"},
-    {"title": "Switchblade Gaming: Best Builds 2026", "url": "https://www.switchbladegaming.com/elden-ring-nightreign/best-builds-2026/"},
-    {"title": "Switchblade Gaming: Solo guide", "url": "https://www.switchbladegaming.com/elden-ring-nightreign/solo-guide-2/"},
-    {"title": "AOEAH: Deep of Night relics tier list", "url": "https://www.aoeah.com/news/4150--elden-ring-nightreign-deep-of-night-best-relics-tier-list--spreadsheet"},
-    {"title": "Game8: Best Relics", "url": "https://game8.co/games/Elden-Ring-Nightreign/archives/524268"},
-    {"title": "Game8: Best Builds for All Classes", "url": "https://game8.co/games/Elden-Ring-Nightreign/archives/525373"},
-    {"title": "Game8: Best Weapons for Each Class", "url": "https://game8.co/games/Elden-Ring-Nightreign/archives/525855"},
-    {"title": "NightreignWiki.com: Tier list 2026", "url": "https://nightreignwiki.com/characters/tier-list/"},
-    {"title": "OfZenAndComputing: Tier list", "url": "https://www.ofzenandcomputing.com/nightreign-tier-list/"},
-    {"title": "LootBar: Undertaker builds", "url": "https://lootbar.gg/blog/en/strongest-undertaker-builds-in-elden-ring-nightreign.html"},
-    {"title": "Timesaver.gg: Scholar guide", "url": "https://timesaver.gg/blog/elden-ring-nightreign-scholar-guide"},
-    {"title": "Method.gg: Executor guide", "url": "https://www.method.gg/nightreign/executor-guide-elden-ring-nightreign"},
-    {"title": "Shacknews: Best weapons ranked", "url": "https://www.shacknews.com/article/145695/best-weapons-elden-ring-nightreign-ranked"},
-    {"title": "EIP Gaming: Ironeye relics", "url": "https://eip.gg/nightreign/guides/ironeye-best-relics/"},
-    {"title": "KeenGamer: Undertaker build", "url": "https://www.keengamer.com/articles/guides/elden-ring-nightreign-dlc-best-undertaker-build/"},
-    {"title": "Steam: Relic God Roll Best builds (Base & DoN)", "url": "https://steamcommunity.com/app/2622380/discussions/0/603041689184276820/"},
-    {"title": "Steam: Which Depth Relics to Keep and Sell?", "url": "https://steamcommunity.com/app/2622380/discussions/0/572641938359119908/"},
-    {"title": "Steam: Do relic stack?", "url": "https://steamcommunity.com/app/2622380/discussions/0/500576192248687493/"},
-    {"title": "Steam: DoN relic Damage Negation vs Max HP", "url": "https://steamcommunity.com/app/2622380/discussions/0/603043051218363118/"},
-    {"title": "Steam guide: Executor's Best Relic Effects for DoN", "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3616955828"},
-    {"title": "Steam guide: Weapon Passives Guide", "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3782041123"},
-    {"title": "Steam guide: Ultimate Scholar Guide (DoN)", "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3656744685"},
-    {"title": "Steam guide: The Huge Recluse Guide", "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3530117501"},
-    {"title": "Steam: Best raider DoN relic effects", "url": "https://steamcommunity.com/app/2622380/discussions/0/603042108906064761/"},
-    {"title": "Steam: Duchess for deep of night", "url": "https://steamcommunity.com/app/2622380/discussions/0/685243980153147988/"},
-    {"title": "Steam News: Nightreign (nessuna patch dopo 1.03.5)", "url": "https://store.steampowered.com/news/app/2622380"},
-    {"title": "MP1st: Hotfix 1.03.5", "url": "https://mp1st.com/title-updates-and-patches/elden-ring-nightreign-hotfix-1-03-5-march-31"},
-    {"title": "Eldenpedia: Patch Notes", "url": "https://eldenring.wiki.gg/wiki/Nightreign:Patch_Notes"},
-    {"title": "wiki.gg: The Night of Dregs", "url": "https://eldenring.wiki.gg/wiki/Nightreign:The_Night_of_Dregs"},
-    {"title": "Switchblade Gaming: Weapon tier list 2026", "url": "https://www.switchbladegaming.com/elden-ring-nightreign/weapon-tier-list-5/"},
-    {"title": "Switchblade Gaming: Ironeye weapons", "url": "https://www.switchbladegaming.com/elden-ring-nightreign/ironeye-weapons/"},
-    {"title": "Switchblade Gaming: Raider guide", "url": "https://www.switchbladegaming.com/elden-ring-nightreign/raider-guide/"},
-    {"title": "Howtoplayhub: Best Relics (2026-09)", "url": "https://howtoplayhub.com/elden-ring-nightreign/best-relics"},
-    {"title": "timesaver.gg: Nightfarers ranked (2026-09)", "url": "https://timesaver.gg/blog/best-nightfarers-elden-ring-nightreign-ranked"},
-    {"title": "NightreignWiki.com: Relics & Builds", "url": "https://nightreignwiki.com/guides/relics-and-builds/"},
-    {"title": "Fextralife: Recluse", "url": "https://eldenringnightreign.wiki.fextralife.com/Recluse"},
-    {"title": "Fextralife: Executor", "url": "https://eldenringnightreign.wiki.fextralife.com/Executor"},
-    {"title": "Fextralife: Scholar", "url": "https://eldenringnightreign.wiki.fextralife.com/Scholar"},
-    {"title": "Fextralife: Undertaker", "url": "https://eldenringnightreign.wiki.fextralife.com/Undertaker"},
-    {"title": "GameRant: Scholar build", "url": "https://gamerant.com/elden-ring-nightreign-best-scholar-build-weapons-relics-passives/"},
-    {"title": "GameRant: Undertaker builds", "url": "https://gamerant.com/elden-ring-nightreign-forsaken-hollow-best-undertaker-build/"},
-    {"title": "Steam guide: Maximizing Arcane: Scholar", "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3619327433"},
-    {"title": "Steam guide: THE Relic Calculator", "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3727381976"},
-    {"title": "Steam: Executor Build Priorities (2026-04)", "url": "https://steamcommunity.com/app/2622380/discussions/0/805722696534172619/"},
-    {"title": "Steam: Executor in deep of night", "url": "https://steamcommunity.com/app/2622380/discussions/0/804592995637891662/"},
-    {"title": "Steam: What's the meta?", "url": "https://steamcommunity.com/app/2622380/discussions/0/766311764554039279/"},
-    {"title": "Steam: Ironeye weapons (2026-10)", "url": "https://steamcommunity.com/app/2622380/discussions/0/574929704291852314/"},
-    {"title": "Steam: Patch 1.03.2 discussion", "url": "https://steamcommunity.com/app/2622380/discussions/0/734782866781661043/"},
-    {"title": "YouTube: AquaZ, This Duchess Build Works For Every Situation (2026-06)", "url": "https://www.youtube.com/watch?v=gV1FbBLiuFU"},
-    {"title": "YouTube: EliteCarlosN, Revenant DPS BEAST in Deep of Night (2026-02)", "url": "https://www.youtube.com/watch?v=VX-UvfXjCwE"},
-    {"title": "YouTube: Guardian Depth 5 solo (2026-10)", "url": "https://www.youtube.com/watch?v=k4FIbTKbf6Y"},
-    {"title": "alfizari: Nightreign Save Editor (tabelle reliquie)", "url": "https://github.com/alfizari/Elden-Ring-Nightreign-Save-Editor"},
-    {"title": "Fextralife: Ironeye", "url": "https://eldenringnightreign.wiki.fextralife.com/Ironeye"},
-    {"title": "Fextralife: Wylder", "url": "https://eldenringnightreign.wiki.fextralife.com/Wylder"},
-    {"title": "Fextralife: Guardian", "url": "https://eldenringnightreign.wiki.fextralife.com/Guardian"},
-    {"title": "Fextralife: Hoarfrost Stomp relic effect", "url": "https://eldenringnightreign.wiki.fextralife.com/Change+Compatible+Armament%27s+Skill+to+Hoarfrost+Stomp+at+Start+of+Expedition"},
-    {"title": "Steam: Tips on Guardian Depth 5", "url": "https://steamcommunity.com/app/2622380/discussions/0/659341490665846360/"},
-    {"title": "Steam: Share your DoN builds!", "url": "https://steamcommunity.com/app/2622380/discussions/0/573792389464878214/"},
-    {"title": "Steam: What are the best relics for deep of the night?", "url": "https://steamcommunity.com/app/2622380/discussions/0/690868226470554105/"},
-    {"title": "Steam: Wylder is USELESS in DON", "url": "https://steamcommunity.com/app/2622380/discussions/0/603043375716846240/"},
-    {"title": "Steam: Guardian Damage Tips?", "url": "https://steamcommunity.com/app/2622380/discussions/0/819211732999243071/"},
-    {"title": "Switchblade Gaming: Patch notes guide 2026", "url": "https://www.switchbladegaming.com/elden-ring-nightreign/patch-notes-guide/"},
-    {"title": "VGTimes: Nightreign news (no patch after 1.03.x)", "url": "https://vgtimes.com/games/elden-ring-nightreign/news/"},
-    {"title": "Steam: Dreg+Libra Raider? (ott. 2026)", "url": "https://steamcommunity.com/app/2622380/discussions/0/574929940135456512/"},
-    {"title": "Steam: Dreg+Libra Raider? pagina 2", "url": "https://steamcommunity.com/app/2622380/discussions/0/574929940135456512/?ctp=2"},
-    {"title": "Steam: dregg build makes me sad (ott. 2026)", "url": "https://steamcommunity.com/app/2622380/discussions/0/565923139446466752/"},
-    {"title": "Steam: Raider (lug. 2026)", "url": "https://steamcommunity.com/app/2622380/discussions/0/590684692649574723/"},
-    {"title": "Steam: low cortisol builds for d5 (ott. 2026)", "url": "https://steamcommunity.com/app/2622380/discussions/0/574930130477216878/"},
-    {"title": "Steam: How To Tame RNG? (ott. 2026)", "url": "https://steamcommunity.com/app/2622380/discussions/0/565923440615310475/"},
-    {"title": "Steam: Revenant Builds - The General Idea (ott. 2026)", "url": "https://steamcommunity.com/app/2622380/discussions/0/565923139446400491/"},
-    {"title": "Steam: Sebastian roar bug (?) (ott. 2026)", "url": "https://steamcommunity.com/app/2622380/discussions/0/565923139446568887/"},
-    {"title": "Steam: what are meta/good relics for Revenant?", "url": "https://steamcommunity.com/app/2622380/discussions/0/686367559407350638/"},
-    {"title": "wiki.gg: Dark Night of the Demon", "url": "https://eldenring.wiki.gg/wiki/Nightreign:Dark_Night_of_the_Demon"},
-    {"title": "Fextralife: The Night of Dregs", "url": "https://eldenringnightreign.wiki.fextralife.com/The+Night+of+Dregs"},
-    {"title": "Fextralife: Duchess", "url": "https://eldenringnightreign.wiki.fextralife.com/Duchess"},
-    {"title": "Fextralife: Raider", "url": "https://eldenringnightreign.wiki.fextralife.com/Raider"},
-    {"title": "Fextralife: Revenant", "url": "https://eldenringnightreign.wiki.fextralife.com/Revenant"},
-    {"title": "Switchblade Gaming: Best Builds (ott. 2026)", "url": "https://www.switchbladegaming.com/elden-ring-nightreign/best-builds/"},
-    {"title": "Steam: executor build? (2026-09)", "url": "https://steamcommunity.com/app/2622380/discussions/0/585061437343311234/"},
-    {"title": "Steam: Night invader in DON (2026-10)", "url": "https://steamcommunity.com/app/2622380/discussions/0/573805072990916291/"},
-    {"title": "Steam: Routing vs combat vs builds (2026-10)", "url": "https://steamcommunity.com/app/2622380/discussions/0/565923139446570196/"},
-    {"title": "Switchblade Gaming: Recluse vs Executor (2026-08)", "url": "https://www.switchbladegaming.com/elden-ring-nightreign/recluse-vs-executor/"},
-    {"title": "Switchblade Gaming: Recluse guide", "url": "https://www.switchbladegaming.com/elden-ring-nightreign/recluse-guide/"},
-    {"title": "Switchblade Gaming: Executor guide", "url": "https://www.switchbladegaming.com/elden-ring-nightreign/executor-guide/"},
-    {"title": "GameRant: Best Relics for Executor", "url": "https://gamerant.com/elden-ring-nightreign-executor-best-relics/"},
-    {"title": "Treyex Gaming: Executor relic priority", "url": "https://www.treyexgaming.com/elden-ring-nightreign-executor-relic-priority/"},
-    {"title": "YouTube: Deep of Night Solo Executor - Crit Only Build", "url": "https://www.youtube.com/watch?v=Dm2EJTxQwuQ"},
-    {"title": "YouTube: The BUSTED Dreg Relic Executor Build FULL GUIDE", "url": "https://www.youtube.com/watch?v=Bf96YPJJWsc"},
-    {"title": "fdaytalk: Scholar build, best relics and passives", "url": "https://www.fdaytalk.com/elden-ring-nightreign-scholar-build-best-relics-and-passives/"},
-    {"title": "KeenGamer: Scholar build", "url": "https://www.keengamer.com/articles/guides/elden-ring-nightreign-dlc-best-scholar-build/"},
-    {"title": "AOEAH: Scholar build guide", "url": "https://www.aoeah.com/news/4239--elden-ring-nightreign-scholar-stats-abilities-relic-weapon--build-guide"},
-    {"title": "AOEAH: Undertaker builds", "url": "https://www.aoeah.com/news/4233--elden-ring-nightreign-undertaker-abilities-skills-stats-weapon--builds-forsaken-hollows"},
-    {"title": "XboxPlay: Best Undertaker build", "url": "https://xboxplay.games/elden-ring-nightreign/best-undertaker-build-in-elden-ring-nightreign-69240"},
-    {"title": "Steam: Your Tier list", "url": "https://steamcommunity.com/app/2622380/discussions/0/844006470562358336/"},
-    {"title": "Steam News API: Nightreign (nessuna patch dopo 1.03.2/1.03.5)", "url": "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=2622380"},
-    {"title": "Steam News API: Nightreign (nessuna patch dopo 1.03.5, controllato 2026-11-15)", "url": "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=2622380&count=10"},
-    {"title": "LFCarry: Classes tier list (2026-11-02, 3 giocatori)", "url": "https://lfcarry.com/guides/elden-ring-nightreign-classes"},
-    {"title": "Steam: Guardian guard counter builds in DoN (ott. 2026)", "url": "https://steamcommunity.com/app/2622380/discussions/0/565923725076136722/"},
-    {"title": "Steam: what do you build for ironeye? (nov. 2026)", "url": "https://steamcommunity.com/app/2622380/discussions/0/573806123111539575/"},
-    {"title": "Steam: can you increase ironeye heavy poison damage? (nov. 2026)", "url": "https://steamcommunity.com/app/2622380/discussions/0/573806123111532317/"},
-    {"title": "Steam: Items during the run + useless relics (nov. 2026)", "url": "https://steamcommunity.com/app/2622380/discussions/0/573805391546458665/"},
-    {"title": "Steam: Thoughts on perfect relic builds that are LEGAL? (nov. 2026)", "url": "https://steamcommunity.com/app/2622380/discussions/0/574932244729182220/"},
-    {"title": "Steam: can someone teach me how to play (nov. 2026)", "url": "https://steamcommunity.com/app/2622380/discussions/0/574932244729349220/"},
-    {"title": "Steam: Lemme heal you (nov. 2026)", "url": "https://steamcommunity.com/app/2622380/discussions/0/573805817326865888/"},
-    {"title": "Steam: highest skill ceiling (nov. 2026)", "url": "https://steamcommunity.com/app/2622380/discussions/0/573805817327064327/"},
-    {"title": "Steam: Learn to PlaY SoLo (nov. 2026)", "url": "https://steamcommunity.com/app/2622380/discussions/0/573805817326938998/"},
-    {"title": "Steam: stuck with crappy players in depth 2 (nov. 2026)", "url": "https://steamcommunity.com/app/2622380/discussions/0/574932244729492388/"},
-    {"title": "Steam: revenant's claw (nov. 2026)", "url": "https://steamcommunity.com/app/2622380/discussions/0/574932530844729614/"},
-    {"title": "Switchblade Gaming: Healing guide", "url": "https://www.switchbladegaming.com/elden-ring-nightreign/healing-guide/"},
-    {"title": "Switchblade Gaming: Crucible Beast guide", "url": "https://www.switchbladegaming.com/elden-ring-nightreign/crucible-beast-guide/"},
-    {"title": "Switchblade Gaming: Revenant guide", "url": "https://www.switchbladegaming.com/elden-ring-nightreign/revenant-guide/"},
-    {"title": "Steam News API: Nightreign (nessuna patch dopo 1.03.5, controllato 2026-12-15)", "url": "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=2622380&count=15"},
-    {"title": "Bandai Namco: Nightreign news", "url": "https://www.bandainamcoent.com/games/nightreign"},
-    {"title": "PropelRC: Nightreign tier list (2026-11-22)", "url": "https://www.propelrc.com/?p=135669"},
-    {"title": "Steam: Restage Duchess Advice (nov. 2026)", "url": "https://steamcommunity.com/app/2622380/discussions/0/574932789910108838/"},
-    {"title": "Steam: dormant power helps discover reapers (nov. 2026)", "url": "https://steamcommunity.com/app/2622380/discussions/0/573807265645137871/"},
-    {"title": "Steam: Is ED libra even possible DON 5? (dic. 2026)", "url": "https://steamcommunity.com/app/2622380/discussions/0/573808570136714867/"},
-    {"title": "Steam: Raider dormant colossal / vs Undertaker (dic. 2026)", "url": "https://steamcommunity.com/app/2622380/discussions/0/574935109713667762/"},
-    {"title": "Steam: Red formidables (dic. 2026)", "url": "https://steamcommunity.com/app/2622380/discussions/0/574934781721353928/"},
-    {"title": "Steam: DON 4+ tips (Guardian)", "url": "https://steamcommunity.com/app/2622380/discussions/0/573808248245736847/"},
-    {"title": "Steam: Executor Rolling attacks (dic. 2026)", "url": "https://steamcommunity.com/app/2622380/discussions/0/574934781721408437/"},
-    {"title": "YouTube: NerfLordMykie, Raider Makes Everdark Balancers EASY MODE (2026-12)", "url": "https://www.youtube.com/watch?v=HWxPVIHUeN4"},
-    {"title": "YouTube: Puff Dragon, Raider - Best Relics and How to Play (2026-12)", "url": "https://www.youtube.com/watch?v=SGQyOhKOWqM"},
-    {"title": "Mobalytics: Dormant powers", "url": "https://mobalytics.gg/elden-ring-nightreign/wiki/dormant-powers"}
+    {
+      "title": "Bandai Namco: patch notes 1.03.2",
+      "url": "https://en.bandainamcoent.eu/elden-ring/news/elden-ring-nightreign-patch-notes-version-1032"
+    },
+    {
+      "title": "Fextralife: Patch Notes",
+      "url": "https://eldenringnightreign.wiki.fextralife.com/Patch_Notes"
+    },
+    {
+      "title": "Fextralife: Relic Effects",
+      "url": "https://eldenringnightreign.wiki.fextralife.com/Relic+Effects"
+    },
+    {
+      "title": "Fextralife: Depths Relics",
+      "url": "https://eldenringnightreign.wiki.fextralife.com/Depths+Relics"
+    },
+    {
+      "title": "Eldenpedia (wiki.gg): Nightreign Relics",
+      "url": "https://eldenring.wiki.gg/wiki/Nightreign:Relics"
+    },
+    {
+      "title": "wiki.gg: Wylder",
+      "url": "https://eldenring.wiki.gg/wiki/Nightreign:Wylder"
+    },
+    {
+      "title": "wiki.gg: Guardian",
+      "url": "https://eldenring.wiki.gg/wiki/Nightreign:Guardian"
+    },
+    {
+      "title": "wiki.gg: Ironeye",
+      "url": "https://eldenring.wiki.gg/wiki/Nightreign:Ironeye"
+    },
+    {
+      "title": "wiki.gg: Duchess",
+      "url": "https://eldenring.wiki.gg/wiki/Nightreign:Duchess"
+    },
+    {
+      "title": "wiki.gg: Raider",
+      "url": "https://eldenring.wiki.gg/wiki/Nightreign:Raider"
+    },
+    {
+      "title": "wiki.gg: Revenant",
+      "url": "https://eldenring.wiki.gg/wiki/Nightreign:Revenant"
+    },
+    {
+      "title": "wiki.gg: Recluse",
+      "url": "https://eldenring.wiki.gg/wiki/Nightreign:Recluse"
+    },
+    {
+      "title": "wiki.gg: Executor",
+      "url": "https://eldenring.wiki.gg/wiki/Nightreign:Executor"
+    },
+    {
+      "title": "wiki.gg: Scholar",
+      "url": "https://eldenring.wiki.gg/wiki/Nightreign:Scholar"
+    },
+    {
+      "title": "wiki.gg: Undertaker",
+      "url": "https://eldenring.wiki.gg/wiki/Nightreign:Undertaker"
+    },
+    {
+      "title": "Switchblade Gaming: Relics tier list (1.03.2)",
+      "url": "https://www.switchbladegaming.com/elden-ring-nightreign/best-relics-tier-list/"
+    },
+    {
+      "title": "Switchblade Gaming: Best Builds 2026",
+      "url": "https://www.switchbladegaming.com/elden-ring-nightreign/best-builds-2026/"
+    },
+    {
+      "title": "Switchblade Gaming: Solo guide",
+      "url": "https://www.switchbladegaming.com/elden-ring-nightreign/solo-guide-2/"
+    },
+    {
+      "title": "AOEAH: Deep of Night relics tier list",
+      "url": "https://www.aoeah.com/news/4150--elden-ring-nightreign-deep-of-night-best-relics-tier-list--spreadsheet"
+    },
+    {
+      "title": "Game8: Best Relics",
+      "url": "https://game8.co/games/Elden-Ring-Nightreign/archives/524268"
+    },
+    {
+      "title": "Game8: Best Builds for All Classes",
+      "url": "https://game8.co/games/Elden-Ring-Nightreign/archives/525373"
+    },
+    {
+      "title": "Game8: Best Weapons for Each Class",
+      "url": "https://game8.co/games/Elden-Ring-Nightreign/archives/525855"
+    },
+    {
+      "title": "NightreignWiki.com: Tier list 2026",
+      "url": "https://nightreignwiki.com/characters/tier-list/"
+    },
+    {
+      "title": "OfZenAndComputing: Tier list",
+      "url": "https://www.ofzenandcomputing.com/nightreign-tier-list/"
+    },
+    {
+      "title": "LootBar: Undertaker builds",
+      "url": "https://lootbar.gg/blog/en/strongest-undertaker-builds-in-elden-ring-nightreign.html"
+    },
+    {
+      "title": "Timesaver.gg: Scholar guide",
+      "url": "https://timesaver.gg/blog/elden-ring-nightreign-scholar-guide"
+    },
+    {
+      "title": "Method.gg: Executor guide",
+      "url": "https://www.method.gg/nightreign/executor-guide-elden-ring-nightreign"
+    },
+    {
+      "title": "Shacknews: Best weapons ranked",
+      "url": "https://www.shacknews.com/article/145695/best-weapons-elden-ring-nightreign-ranked"
+    },
+    {
+      "title": "EIP Gaming: Ironeye relics",
+      "url": "https://eip.gg/nightreign/guides/ironeye-best-relics/"
+    },
+    {
+      "title": "KeenGamer: Undertaker build",
+      "url": "https://www.keengamer.com/articles/guides/elden-ring-nightreign-dlc-best-undertaker-build/"
+    },
+    {
+      "title": "Steam: Relic God Roll Best builds (Base & DoN)",
+      "url": "https://steamcommunity.com/app/2622380/discussions/0/603041689184276820/"
+    },
+    {
+      "title": "Steam: Which Depth Relics to Keep and Sell?",
+      "url": "https://steamcommunity.com/app/2622380/discussions/0/572641938359119908/"
+    },
+    {
+      "title": "Steam: Do relic stack?",
+      "url": "https://steamcommunity.com/app/2622380/discussions/0/500576192248687493/"
+    },
+    {
+      "title": "Steam: DoN relic Damage Negation vs Max HP",
+      "url": "https://steamcommunity.com/app/2622380/discussions/0/603043051218363118/"
+    },
+    {
+      "title": "Steam guide: Executor's Best Relic Effects for DoN",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3616955828"
+    },
+    {
+      "title": "Steam guide: Weapon Passives Guide",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3782041123"
+    },
+    {
+      "title": "Steam guide: Ultimate Scholar Guide (DoN)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3656744685"
+    },
+    {
+      "title": "Steam guide: The Huge Recluse Guide",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3530117501"
+    },
+    {
+      "title": "Steam: Best raider DoN relic effects",
+      "url": "https://steamcommunity.com/app/2622380/discussions/0/603042108906064761/"
+    },
+    {
+      "title": "Steam: Duchess for deep of night",
+      "url": "https://steamcommunity.com/app/2622380/discussions/0/685243980153147988/"
+    },
+    {
+      "title": "Steam News: Nightreign (nessuna patch dopo 1.03.5)",
+      "url": "https://store.steampowered.com/news/app/2622380"
+    },
+    {
+      "title": "MP1st: Hotfix 1.03.5",
+      "url": "https://mp1st.com/title-updates-and-patches/elden-ring-nightreign-hotfix-1-03-5-march-31"
+    },
+    {
+      "title": "Eldenpedia: Patch Notes",
+      "url": "https://eldenring.wiki.gg/wiki/Nightreign:Patch_Notes"
+    },
+    {
+      "title": "wiki.gg: The Night of Dregs",
+      "url": "https://eldenring.wiki.gg/wiki/Nightreign:The_Night_of_Dregs"
+    },
+    {
+      "title": "Switchblade Gaming: Weapon tier list 2026",
+      "url": "https://www.switchbladegaming.com/elden-ring-nightreign/weapon-tier-list-5/"
+    },
+    {
+      "title": "Switchblade Gaming: Ironeye weapons",
+      "url": "https://www.switchbladegaming.com/elden-ring-nightreign/ironeye-weapons/"
+    },
+    {
+      "title": "Switchblade Gaming: Raider guide",
+      "url": "https://www.switchbladegaming.com/elden-ring-nightreign/raider-guide/"
+    },
+    {
+      "title": "Howtoplayhub: Best Relics (2026-09)",
+      "url": "https://howtoplayhub.com/elden-ring-nightreign/best-relics"
+    },
+    {
+      "title": "timesaver.gg: Nightfarers ranked (2026-09)",
+      "url": "https://timesaver.gg/blog/best-nightfarers-elden-ring-nightreign-ranked"
+    },
+    {
+      "title": "NightreignWiki.com: Relics & Builds",
+      "url": "https://nightreignwiki.com/guides/relics-and-builds/"
+    },
+    {
+      "title": "Fextralife: Recluse",
+      "url": "https://eldenringnightreign.wiki.fextralife.com/Recluse"
+    },
+    {
+      "title": "Fextralife: Executor",
+      "url": "https://eldenringnightreign.wiki.fextralife.com/Executor"
+    },
+    {
+      "title": "Fextralife: Scholar",
+      "url": "https://eldenringnightreign.wiki.fextralife.com/Scholar"
+    },
+    {
+      "title": "Fextralife: Undertaker",
+      "url": "https://eldenringnightreign.wiki.fextralife.com/Undertaker"
+    },
+    {
+      "title": "GameRant: Scholar build",
+      "url": "https://gamerant.com/elden-ring-nightreign-best-scholar-build-weapons-relics-passives/"
+    },
+    {
+      "title": "GameRant: Undertaker builds",
+      "url": "https://gamerant.com/elden-ring-nightreign-forsaken-hollow-best-undertaker-build/"
+    },
+    {
+      "title": "Steam guide: Maximizing Arcane: Scholar",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3619327433"
+    },
+    {
+      "title": "Steam guide: THE Relic Calculator",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3727381976"
+    },
+    {
+      "title": "Steam: Executor Build Priorities (2026-04)",
+      "url": "https://steamcommunity.com/app/2622380/discussions/0/805722696534172619/"
+    },
+    {
+      "title": "Steam: Executor in deep of night",
+      "url": "https://steamcommunity.com/app/2622380/discussions/0/804592995637891662/"
+    },
+    {
+      "title": "Steam: What's the meta?",
+      "url": "https://steamcommunity.com/app/2622380/discussions/0/766311764554039279/"
+    },
+    {
+      "title": "Steam: Ironeye weapons (2026-10)",
+      "url": "https://steamcommunity.com/app/2622380/discussions/0/574929704291852314/"
+    },
+    {
+      "title": "Steam: Patch 1.03.2 discussion",
+      "url": "https://steamcommunity.com/app/2622380/discussions/0/734782866781661043/"
+    },
+    {
+      "title": "YouTube: AquaZ, This Duchess Build Works For Every Situation (2026-06)",
+      "url": "https://www.youtube.com/watch?v=gV1FbBLiuFU"
+    },
+    {
+      "title": "YouTube: EliteCarlosN, Revenant DPS BEAST in Deep of Night (2026-02)",
+      "url": "https://www.youtube.com/watch?v=VX-UvfXjCwE"
+    },
+    {
+      "title": "YouTube: Guardian Depth 5 solo (2026-10)",
+      "url": "https://www.youtube.com/watch?v=k4FIbTKbf6Y"
+    },
+    {
+      "title": "alfizari: Nightreign Save Editor (tabelle reliquie)",
+      "url": "https://github.com/alfizari/Elden-Ring-Nightreign-Save-Editor"
+    },
+    {
+      "title": "Fextralife: Ironeye",
+      "url": "https://eldenringnightreign.wiki.fextralife.com/Ironeye"
+    },
+    {
+      "title": "Fextralife: Wylder",
+      "url": "https://eldenringnightreign.wiki.fextralife.com/Wylder"
+    },
+    {
+      "title": "Fextralife: Guardian",
+      "url": "https://eldenringnightreign.wiki.fextralife.com/Guardian"
+    },
+    {
+      "title": "Fextralife: Hoarfrost Stomp relic effect",
+      "url": "https://eldenringnightreign.wiki.fextralife.com/Change+Compatible+Armament%27s+Skill+to+Hoarfrost+Stomp+at+Start+of+Expedition"
+    },
+    {
+      "title": "Steam: Tips on Guardian Depth 5",
+      "url": "https://steamcommunity.com/app/2622380/discussions/0/659341490665846360/"
+    },
+    {
+      "title": "Steam: Share your DoN builds!",
+      "url": "https://steamcommunity.com/app/2622380/discussions/0/573792389464878214/"
+    },
+    {
+      "title": "Steam: What are the best relics for deep of the night?",
+      "url": "https://steamcommunity.com/app/2622380/discussions/0/690868226470554105/"
+    },
+    {
+      "title": "Steam: Wylder is USELESS in DON",
+      "url": "https://steamcommunity.com/app/2622380/discussions/0/603043375716846240/"
+    },
+    {
+      "title": "Steam: Guardian Damage Tips?",
+      "url": "https://steamcommunity.com/app/2622380/discussions/0/819211732999243071/"
+    },
+    {
+      "title": "Switchblade Gaming: Patch notes guide 2026",
+      "url": "https://www.switchbladegaming.com/elden-ring-nightreign/patch-notes-guide/"
+    },
+    {
+      "title": "VGTimes: Nightreign news (no patch after 1.03.x)",
+      "url": "https://vgtimes.com/games/elden-ring-nightreign/news/"
+    },
+    {
+      "title": "Steam: Dreg+Libra Raider? (ott. 2026)",
+      "url": "https://steamcommunity.com/app/2622380/discussions/0/574929940135456512/"
+    },
+    {
+      "title": "Steam: Dreg+Libra Raider? pagina 2",
+      "url": "https://steamcommunity.com/app/2622380/discussions/0/574929940135456512/?ctp=2"
+    },
+    {
+      "title": "Steam: dregg build makes me sad (ott. 2026)",
+      "url": "https://steamcommunity.com/app/2622380/discussions/0/565923139446466752/"
+    },
+    {
+      "title": "Steam: Raider (lug. 2026)",
+      "url": "https://steamcommunity.com/app/2622380/discussions/0/590684692649574723/"
+    },
+    {
+      "title": "Steam: low cortisol builds for d5 (ott. 2026)",
+      "url": "https://steamcommunity.com/app/2622380/discussions/0/574930130477216878/"
+    },
+    {
+      "title": "Steam: How To Tame RNG? (ott. 2026)",
+      "url": "https://steamcommunity.com/app/2622380/discussions/0/565923440615310475/"
+    },
+    {
+      "title": "Steam: Revenant Builds - The General Idea (ott. 2026)",
+      "url": "https://steamcommunity.com/app/2622380/discussions/0/565923139446400491/"
+    },
+    {
+      "title": "Steam: Sebastian roar bug (?) (ott. 2026)",
+      "url": "https://steamcommunity.com/app/2622380/discussions/0/565923139446568887/"
+    },
+    {
+      "title": "Steam: what are meta/good relics for Revenant?",
+      "url": "https://steamcommunity.com/app/2622380/discussions/0/686367559407350638/"
+    },
+    {
+      "title": "wiki.gg: Dark Night of the Demon",
+      "url": "https://eldenring.wiki.gg/wiki/Nightreign:Dark_Night_of_the_Demon"
+    },
+    {
+      "title": "Fextralife: The Night of Dregs",
+      "url": "https://eldenringnightreign.wiki.fextralife.com/The+Night+of+Dregs"
+    },
+    {
+      "title": "Fextralife: Duchess",
+      "url": "https://eldenringnightreign.wiki.fextralife.com/Duchess"
+    },
+    {
+      "title": "Fextralife: Raider",
+      "url": "https://eldenringnightreign.wiki.fextralife.com/Raider"
+    },
+    {
+      "title": "Fextralife: Revenant",
+      "url": "https://eldenringnightreign.wiki.fextralife.com/Revenant"
+    },
+    {
+      "title": "Switchblade Gaming: Best Builds (ott. 2026)",
+      "url": "https://www.switchbladegaming.com/elden-ring-nightreign/best-builds/"
+    },
+    {
+      "title": "Steam: executor build? (2026-09)",
+      "url": "https://steamcommunity.com/app/2622380/discussions/0/585061437343311234/"
+    },
+    {
+      "title": "Steam: Night invader in DON (2026-10)",
+      "url": "https://steamcommunity.com/app/2622380/discussions/0/573805072990916291/"
+    },
+    {
+      "title": "Steam: Routing vs combat vs builds (2026-10)",
+      "url": "https://steamcommunity.com/app/2622380/discussions/0/565923139446570196/"
+    },
+    {
+      "title": "Switchblade Gaming: Recluse vs Executor (2026-08)",
+      "url": "https://www.switchbladegaming.com/elden-ring-nightreign/recluse-vs-executor/"
+    },
+    {
+      "title": "Switchblade Gaming: Recluse guide",
+      "url": "https://www.switchbladegaming.com/elden-ring-nightreign/recluse-guide/"
+    },
+    {
+      "title": "Switchblade Gaming: Executor guide",
+      "url": "https://www.switchbladegaming.com/elden-ring-nightreign/executor-guide/"
+    },
+    {
+      "title": "GameRant: Best Relics for Executor",
+      "url": "https://gamerant.com/elden-ring-nightreign-executor-best-relics/"
+    },
+    {
+      "title": "Treyex Gaming: Executor relic priority",
+      "url": "https://www.treyexgaming.com/elden-ring-nightreign-executor-relic-priority/"
+    },
+    {
+      "title": "YouTube: Deep of Night Solo Executor - Crit Only Build",
+      "url": "https://www.youtube.com/watch?v=Dm2EJTxQwuQ"
+    },
+    {
+      "title": "YouTube: The BUSTED Dreg Relic Executor Build FULL GUIDE",
+      "url": "https://www.youtube.com/watch?v=Bf96YPJJWsc"
+    },
+    {
+      "title": "fdaytalk: Scholar build, best relics and passives",
+      "url": "https://www.fdaytalk.com/elden-ring-nightreign-scholar-build-best-relics-and-passives/"
+    },
+    {
+      "title": "KeenGamer: Scholar build",
+      "url": "https://www.keengamer.com/articles/guides/elden-ring-nightreign-dlc-best-scholar-build/"
+    },
+    {
+      "title": "AOEAH: Scholar build guide",
+      "url": "https://www.aoeah.com/news/4239--elden-ring-nightreign-scholar-stats-abilities-relic-weapon--build-guide"
+    },
+    {
+      "title": "AOEAH: Undertaker builds",
+      "url": "https://www.aoeah.com/news/4233--elden-ring-nightreign-undertaker-abilities-skills-stats-weapon--builds-forsaken-hollows"
+    },
+    {
+      "title": "XboxPlay: Best Undertaker build",
+      "url": "https://xboxplay.games/elden-ring-nightreign/best-undertaker-build-in-elden-ring-nightreign-69240"
+    },
+    {
+      "title": "Steam: Your Tier list",
+      "url": "https://steamcommunity.com/app/2622380/discussions/0/844006470562358336/"
+    },
+    {
+      "title": "Steam News API: Nightreign (nessuna patch dopo 1.03.2/1.03.5)",
+      "url": "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=2622380"
+    },
+    {
+      "title": "Steam News API: Nightreign (nessuna patch dopo 1.03.5, controllato 2026-11-15)",
+      "url": "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=2622380&count=10"
+    },
+    {
+      "title": "LFCarry: Classes tier list (2026-11-02, 3 giocatori)",
+      "url": "https://lfcarry.com/guides/elden-ring-nightreign-classes"
+    },
+    {
+      "title": "Steam: Guardian guard counter builds in DoN (ott. 2026)",
+      "url": "https://steamcommunity.com/app/2622380/discussions/0/565923725076136722/"
+    },
+    {
+      "title": "Steam: what do you build for ironeye? (nov. 2026)",
+      "url": "https://steamcommunity.com/app/2622380/discussions/0/573806123111539575/"
+    },
+    {
+      "title": "Steam: can you increase ironeye heavy poison damage? (nov. 2026)",
+      "url": "https://steamcommunity.com/app/2622380/discussions/0/573806123111532317/"
+    },
+    {
+      "title": "Steam: Items during the run + useless relics (nov. 2026)",
+      "url": "https://steamcommunity.com/app/2622380/discussions/0/573805391546458665/"
+    },
+    {
+      "title": "Steam: Thoughts on perfect relic builds that are LEGAL? (nov. 2026)",
+      "url": "https://steamcommunity.com/app/2622380/discussions/0/574932244729182220/"
+    },
+    {
+      "title": "Steam: can someone teach me how to play (nov. 2026)",
+      "url": "https://steamcommunity.com/app/2622380/discussions/0/574932244729349220/"
+    },
+    {
+      "title": "Steam: Lemme heal you (nov. 2026)",
+      "url": "https://steamcommunity.com/app/2622380/discussions/0/573805817326865888/"
+    },
+    {
+      "title": "Steam: highest skill ceiling (nov. 2026)",
+      "url": "https://steamcommunity.com/app/2622380/discussions/0/573805817327064327/"
+    },
+    {
+      "title": "Steam: Learn to PlaY SoLo (nov. 2026)",
+      "url": "https://steamcommunity.com/app/2622380/discussions/0/573805817326938998/"
+    },
+    {
+      "title": "Steam: stuck with crappy players in depth 2 (nov. 2026)",
+      "url": "https://steamcommunity.com/app/2622380/discussions/0/574932244729492388/"
+    },
+    {
+      "title": "Steam: revenant's claw (nov. 2026)",
+      "url": "https://steamcommunity.com/app/2622380/discussions/0/574932530844729614/"
+    },
+    {
+      "title": "Switchblade Gaming: Healing guide",
+      "url": "https://www.switchbladegaming.com/elden-ring-nightreign/healing-guide/"
+    },
+    {
+      "title": "Switchblade Gaming: Crucible Beast guide",
+      "url": "https://www.switchbladegaming.com/elden-ring-nightreign/crucible-beast-guide/"
+    },
+    {
+      "title": "Switchblade Gaming: Revenant guide",
+      "url": "https://www.switchbladegaming.com/elden-ring-nightreign/revenant-guide/"
+    },
+    {
+      "title": "Steam News API: Nightreign (nessuna patch dopo 1.03.5, controllato 2026-12-15)",
+      "url": "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=2622380&count=15"
+    },
+    {
+      "title": "Bandai Namco: Nightreign news",
+      "url": "https://www.bandainamcoent.com/games/nightreign"
+    },
+    {
+      "title": "PropelRC: Nightreign tier list (2026-11-22)",
+      "url": "https://www.propelrc.com/?p=135669"
+    },
+    {
+      "title": "Steam: Restage Duchess Advice (nov. 2026)",
+      "url": "https://steamcommunity.com/app/2622380/discussions/0/574932789910108838/"
+    },
+    {
+      "title": "Steam: dormant power helps discover reapers (nov. 2026)",
+      "url": "https://steamcommunity.com/app/2622380/discussions/0/573807265645137871/"
+    },
+    {
+      "title": "Steam: Is ED libra even possible DON 5? (dic. 2026)",
+      "url": "https://steamcommunity.com/app/2622380/discussions/0/573808570136714867/"
+    },
+    {
+      "title": "Steam: Raider dormant colossal / vs Undertaker (dic. 2026)",
+      "url": "https://steamcommunity.com/app/2622380/discussions/0/574935109713667762/"
+    },
+    {
+      "title": "Steam: Red formidables (dic. 2026)",
+      "url": "https://steamcommunity.com/app/2622380/discussions/0/574934781721353928/"
+    },
+    {
+      "title": "Steam: DON 4+ tips (Guardian)",
+      "url": "https://steamcommunity.com/app/2622380/discussions/0/573808248245736847/"
+    },
+    {
+      "title": "Steam: Executor Rolling attacks (dic. 2026)",
+      "url": "https://steamcommunity.com/app/2622380/discussions/0/574934781721408437/"
+    },
+    {
+      "title": "YouTube: NerfLordMykie, Raider Makes Everdark Balancers EASY MODE (2026-12)",
+      "url": "https://www.youtube.com/watch?v=HWxPVIHUeN4"
+    },
+    {
+      "title": "YouTube: Puff Dragon, Raider - Best Relics and How to Play (2026-12)",
+      "url": "https://www.youtube.com/watch?v=SGQyOhKOWqM"
+    },
+    {
+      "title": "Mobalytics: Dormant powers",
+      "url": "https://mobalytics.gg/elden-ring-nightreign/wiki/dormant-powers"
+    }
   ]
 }

@@ -14,7 +14,7 @@ from pathlib import Path
 
 from paths import BUNDLED_RESEARCH, DOWNLOADED_RESEARCH, RAW_URL
 
-FILES = ("meta.json", "ratings.json", "characters.json")
+FILES = ("meta.json", "ratings.json", "characters.json", "unlocks.json")
 TIMEOUT = 15
 
 
@@ -54,6 +54,10 @@ def validate(folder):
     characters = json.loads((folder / "characters.json").read_text(encoding="utf-8"))
     if not isinstance(characters.get("characters"), dict) or not characters["characters"]:
         raise ValueError("characters.json: nessun personaggio")
+    unlocks = json.loads((folder / "unlocks.json").read_text(encoding="utf-8"))
+    ids = [i["id"] for c in unlocks["categories"] for g in c["groups"] for i in g["items"]]
+    if not ids or len(ids) != len(set(ids)):
+        raise ValueError("unlocks.json: nessuna voce o id ripetuti")
 
 
 def fetch(name):

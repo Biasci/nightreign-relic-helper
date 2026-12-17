@@ -18,10 +18,13 @@ from urllib.parse import parse_qs, urlparse
 
 import research
 from analysis import Ratings, analyze
-from paths import UI_DIR
+from paths import UI_DIR, USER_DIR
 from save_reader import GameData, find_saves, read_save
 
 IDLE_TIMEOUT = 30  # secondi senza segnali dalla finestra prima di chiudere
+# Porta fissa: il browser lega le preferenze salvate (lingua, filtri) all'indirizzo, porta compresa.
+PORT = 47321
+PROGRESS_FILE = USER_DIR / "unlock-progress.json"
 
 game = GameData()
 EFFECT_NAMES_IT = {e["name_en"]: e["name_it"] for e in game.effects.values()}
@@ -64,6 +67,12 @@ class Handler(SimpleHTTPRequestHandler):
     def log_message(self, *args):
         pass
 
+    def end_headers(self):
+        # Così dopo un aggiornamento dell'app la finestra non usa copie vecchie di HTML e JS.
+        if not self.path.startswith("/api/"):
+            self.send_header("Cache-Control", "no-cache")
+        super().end_headers()
+
     def send_json(self, payload, status=200):
         body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
         self.send_response(status)
@@ -84,6 +93,11 @@ class Handler(SimpleHTTPRequestHandler):
             return self.send_json({"saves": saves_info(), "characters": game.characters})
         if url.path == "/api/research":
             return self.send_json({"meta": research.load("meta.json"), "update": update})
+        if url.path == "/api/unlocks":
+            try:
+                return self.send_json({**research.load("unlocks.json"), "progress": read_progress()})
+            except OSError:
+                return self.send_json({"error": "unlocks.json mancante"}, 404)
         if url.path == "/api/characters":
             # I nomi degli effetti nella ricerca sono in inglese: si aggiungono quelli italiani del gioco.
             return self.send_json({**research.load("characters.json"), "names_it": EFFECT_NAMES_IT})
@@ -107,6 +121,37 @@ class Handler(SimpleHTTPRequestHandler):
             return self.send_json({"mtime": mtime, "relics": analyzed})
         self.send_json({"error": "Richiesta sconosciuta."}, 404)
 
+    def do_POST(self):
+        # Solo i progressi degli sblocchi: {id: true/false}, salvati nella cartella utente.
+        if urlparse(self.path).path != "/api/unlock-progress":
+            return self.send_json({"error": "Richiesta sconosciuta."}, 404)
+        try:
+            length = min(int(self.headers.get("Content-Length", 0)), 64 * 1024)
+            changes = json.loads(self.rfile.read(length))
+            if not isinstance(changes, dict):
+                raise ValueError("formato non valido")
+        except ValueError as exc:
+            return self.send_json({"error": f"Richiesta non valida: {exc}"}, 400)
+        progress = read_progress()
+        for key, done in changes.items():
+            if done:
+                progress[str(key)] = True
+            else:
+                progress.pop(str(key), None)
+        USER_DIR.mkdir(parents=True, exist_ok=True)
+        tmp = PROGRESS_FILE.with_suffix(".tmp")
+        tmp.write_text(json.dumps(progress, ensure_ascii=False), encoding="utf-8")
+        tmp.replace(PROGRESS_FILE)
+        self.send_json(progress)
+
+
+def read_progress():
+    try:
+        data = json.loads(PROGRESS_FILE.read_text(encoding="utf-8"))
+        return data if isinstance(data, dict) else {}
+    except (OSError, ValueError):
+        return {}
+
 
 def open_window(url):
     edge = shutil.which("msedge") or next(
@@ -121,8 +166,12 @@ def open_window(url):
 def main():
     # Per lo sviluppo: --dev [porta] non apre la finestra e non si chiude da solo.
     dev = "--dev" in sys.argv
-    port = int(sys.argv[-1]) if dev and sys.argv[-1].isdigit() else 0
-    server = ThreadingHTTPServer(("127.0.0.1", port), Handler)
+    port = int(sys.argv[-1]) if dev and sys.argv[-1].isdigit() else PORT
+    try:
+        server = ThreadingHTTPServer(("127.0.0.1", port), Handler)
+    except OSError:
+        # Porta occupata (per esempio un'altra copia aperta): si usa una porta libera qualsiasi.
+        server = ThreadingHTTPServer(("127.0.0.1", 0), Handler)
     url = f"http://127.0.0.1:{server.server_address[1]}/"
     print(f"Nightreign Relic Helper in esecuzione su {url}", flush=True)
     threading.Thread(target=check_update, daemon=True).start()

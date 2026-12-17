@@ -31,10 +31,21 @@
     <button class="tab" data-tab="junk" data-i18n="tabJunk"></button>
     <button class="tab" disabled data-i18n="tabBuilds" data-i18n-title="soon"></button>
     <button class="tab" data-tab="characters" data-i18n="tabCharacters"></button>
+    <button class="tab" data-tab="unlocks" data-i18n="tabUnlocks"></button>
   </nav>
 
   <div id="updateBanner" class="banner" hidden></div>
   <div id="notice" class="banner" hidden></div>
+
+  <section id="unlockView" class="char-view" hidden>
+    <div class="unlock-bar">
+      <div class="chips" id="unlockCats"></div>
+      <input id="unlockSearch" type="search" data-i18n-placeholder="unlockSearch">
+      <label class="solo"><input id="hideDone" type="checkbox"> <span data-i18n="hideDone"></span></label>
+    </div>
+    <p id="unlockSummary" class="summary"></p>
+    <div id="unlockBody"></div>
+  </section>
 
   <section id="charView" class="char-view" hidden>
     <div class="char-picker" id="charPicker"></div>
@@ -46,13 +57,16 @@
       <button class="chip on" data-kind="all"><span data-i18n="kindAll"></span></button>
       <button class="chip" data-kind="duplicate"><span data-i18n="kindDuplicates"></span> <b id="nDuplicate"></b></button>
       <button class="chip" data-kind="dominated"><span data-i18n="kindDominated"></span> <b id="nDominated"></b></button>
-      <button class="chip" data-kind="surplus"><span data-i18n="kindSurplus"></span> <b id="nSurplus"></b></button>
+      <button class="chip" data-kind="weakOnly" data-i18n-title="kindWeakOnlyHelp"><span data-i18n="kindWeakOnly"></span> <b id="nWeakOnly"></b></button>
+      <button class="chip" data-kind="surplus" data-i18n-title="thresholdHelp"><span data-i18n="kindSurplus"></span> <b id="nSurplus"></b></button>
+      <button class="chip" id="worstToggle" data-i18n="worstEffects"></button>
     </div>
     <label class="threshold" data-i18n-title="thresholdHelp">
       <span data-i18n="threshold"></span> <input id="threshold" type="range" min="1" max="5" value="2"> <b id="thresholdValue">2</b>
     </label>
     <label class="solo"><input id="solo" type="checkbox" checked> <span data-i18n="solo"></span></label>
     <p class="hint" data-i18n-html="junkHint"></p>
+    <div id="worstPanel" class="worst" hidden></div>
   </section>
 
   <section class="filters" id="filters">
@@ -81,5 +95,6 @@
   <script src="i18n.js"></script>
   <script src="app.js"></script>
   <script src="characters.js"></script>
+  <script src="unlocks.js"></script>
 </body>
 </html>

@@ -183,11 +183,44 @@ function computeKeep() {
 }
 
 // Motivo per buttare la reliquia, oppure null.
+// Voto massimo degli effetti "scarsi": 0-1 = inutili o quasi (in solitaria, se l'opzione è attiva).
+const WEAK_SCORE = 1;
+
 function verdictOf(relic) {
   if (!relic.salable) return null; // reliquia unica: il gioco non la fa vendere
   if (relic.verdict) return relic.verdict;
+  if (relic.effect_scores.every((s) => s <= WEAK_SCORE)) return { kind: "weakOnly" };
   if (!state.keep.has(relic.uid)) return { kind: "surplus" };
   return null;
+}
+
+// Gli effetti peggiori tra quelli che hai: voto, quante reliquie li portano, e quante di
+// queste non hanno nessun effetto migliore.
+function renderWorst() {
+  const t = T();
+  const effects = new Map();
+  for (const r of state.relics) {
+    if (!r.salable) continue;
+    r.effects.forEach((e, i) => {
+      const s = r.effect_scores[i];
+      if (s > 2) return;
+      const key = baseName(e.name_en);
+      if (!effects.has(key)) effects.set(key, { name: nm(e).replace(/\s*\+\d+$/, ""), score: s, count: 0, alone: 0 });
+      const x = effects.get(key);
+      x.score = Math.min(x.score, s);
+      x.count += 1;
+      if (r.effect_scores.every((v) => v <= WEAK_SCORE)) x.alone += 1;
+    });
+  }
+  const rows = [...effects.values()].sort((a, b) => a.score - b.score || b.count - a.count);
+  const groups = [0, 1, 2].map((score) => {
+    const list = rows.filter((x) => x.score === score);
+    if (!list.length) return "";
+    return `<h4>${t.worstGroup[score]}</h4><ul>${list.map((x) => `
+      <li><button class="link" data-effect="${esc(x.name)}">${esc(x.name)}</button>
+        <span class="muted">${t.worstCount(x.count, x.alone)}</span></li>`).join("")}</ul>`;
+  }).join("");
+  $("#worstPanel").innerHTML = `<p class="why">${t.worstHelp}</p>${groups}`;
 }
 
 function matches(relic) {
@@ -252,6 +285,7 @@ function reasonOf(relic, verdict) {
     return `${t.reasonDominated(keep.deep)}
       <div class="keeper ${keep.color}"><b>${esc(nm(keep))}</b><ul>${effectList(keep, false)}</ul></div>`;
   }
+  if (verdict.kind === "weakOnly") return t.reasonWeakOnly;
   return t.reasonSurplus(state.junk.threshold, relic.effect_scores.some((s) => s >= USEFUL_SCORE));
 }
 
@@ -283,6 +317,7 @@ function relicCard(r) {
 
 function render() {
   if (state.tab === "characters") return renderCharacters();
+  if (state.tab === "unlocks") return renderUnlocks();
   const t = T();
   const total = state.relics.length;
   let list = state.relics.filter(matches);
@@ -294,6 +329,8 @@ function render() {
     $("#nDuplicate").textContent = count("duplicate");
     $("#nDominated").textContent = count("dominated");
     $("#nSurplus").textContent = count("surplus");
+    $("#nWeakOnly").textContent = count("weakOnly");
+    if (!$("#worstPanel").hidden) renderWorst();
     list = state.junk.kind === "all" ? junk : junk.filter((r) => verdictOf(r).kind === state.junk.kind);
     summary = t.junkSummary(junk.length, total) + (list.length !== junk.length ? t.shownCount(list.length) : "");
   } else {
@@ -336,9 +373,11 @@ document.querySelector(".tabs").addEventListener("click", (e) => {
   document.querySelectorAll(".tab").forEach((x) => x.classList.toggle("active", x === tab));
   state.tab = tab.dataset.tab;
   const chars = state.tab === "characters";
+  const unlocks = state.tab === "unlocks";
   $("#junkBar").hidden = state.tab !== "junk";
   $("#charView").hidden = !chars;
-  for (const id of ["#filters", "#summary", "#list", "#more"]) $(id).hidden = chars;
+  $("#unlockView").hidden = !unlocks;
+  for (const id of ["#filters", "#summary", "#list", "#more"]) $(id).hidden = chars || unlocks;
   refilter();
 });
 
@@ -355,7 +394,15 @@ $("#colors").addEventListener("click", (e) => {
 $("#kinds").addEventListener("click", (e) => {
   const chip = e.target.closest(".chip");
   if (!chip) return;
+  if (chip.id === "worstToggle") {
+    const panel = $("#worstPanel");
+    panel.hidden = !panel.hidden;
+    chip.classList.toggle("on", !panel.hidden);
+    if (!panel.hidden) renderWorst();
+    return;
+  }
   setChip("#kinds", chip);
+  $("#worstToggle").classList.toggle("on", !$("#worstPanel").hidden);
   state.junk.kind = chip.dataset.kind;
   refilter();
 });
@@ -375,6 +422,19 @@ $("#solo").addEventListener("change", (e) => {
   loadRelics();
 });
 $("#showMore").addEventListener("click", () => { state.shown += PAGE; render(); });
+// Clic su un effetto della lista: mostra le reliquie che lo portano.
+$("#worstPanel").addEventListener("click", (e) => {
+  const btn = e.target.closest("[data-effect]");
+  if (!btn) return;
+  $("#search").value = btn.dataset.effect;
+  state.filters.text = btn.dataset.effect.toLowerCase();
+  const all = document.querySelector('#kinds [data-kind="all"]');
+  setChip("#kinds", all);
+  $("#worstToggle").classList.add("on");
+  state.junk.kind = "all";
+  refilter();
+  $("#list").scrollIntoView({ behavior: "smooth" });
+});
 $("#refresh").addEventListener("click", async () => {
   const btn = $("#refresh");
   btn.disabled = true;

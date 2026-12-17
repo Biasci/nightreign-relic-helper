@@ -112,13 +112,20 @@ mark { background: #5a4a1e; color: inherit; border-radius: 2px; }
 .solo input { accent-color: var(--gold); width: 16px; height: 16px; }
 .hint { flex-basis: 100%; margin: 0; color: var(--muted); font-size: 12.5px; }
 .hint b { color: var(--text); font-weight: 600; }
-code { background: var(--panel-2); border-radius: 4px; padding: 0 4px; font-size: 12px; }
+code { background: var(--panel-2); border-radius: 4px; padding: 0 4px; font-size: 12px; overflow-wrap: anywhere; }
 
 .badges { display: flex; gap: 4px; }
 .badge.junk { color: var(--text); border-color: var(--line); }
 .badge.duplicate { background: #3a2424; border-color: #6b3a3a; }
 .badge.dominated { background: #3a2f1c; border-color: #6b5530; }
 .badge.surplus { background: #262433; border-color: #45405a; }
+.badge.weakOnly { background: #3a2424; border-color: #6b3a3a; }
+.worst { flex-basis: 100%; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 10px 14px; }
+.worst h4 { margin: 10px 0 4px; font-size: 13px; color: var(--gold); }
+.worst ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr)); gap: 2px 16px; }
+.worst li { font-size: 13px; }
+button.link { background: none; border: 0; padding: 0; color: var(--text); text-align: left; text-decoration: underline dotted; }
+button.link:hover { color: var(--gold); }
 .relic .keep { margin-top: 6px; font-size: 12px; color: var(--green); }
 .relic .keep b { font-weight: 600; }
 
@@ -184,6 +191,30 @@ code { background: var(--panel-2); border-radius: 4px; padding: 0 4px; font-size
 .relic .pos { font-size: 11px; color: var(--muted); margin-bottom: 2px; letter-spacing: .02em; }
 .relic li.off { opacity: .4; }
 .badge.score-badge { color: var(--gold); border-color: #6b5530; background: #2a2416; }
+
+.unlock-bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 6px; }
+.unlock-bar input[type=search] { flex: 1 1 240px; min-width: 0; }
+.unlock-bar .chip b { color: var(--muted); font-weight: 500; margin-left: 4px; }
+.unlock-group h2 { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.unlock-group h2 .who { color: var(--muted); font: 500 13px/1 "Segoe UI", system-ui, sans-serif; }
+.progress { display: inline-block; width: 90px; height: 6px; border-radius: 3px; background: var(--panel-2); overflow: hidden; }
+.progress span { display: block; height: 100%; background: var(--green); }
+.progress-num { font: 500 12px/1 "Segoe UI", system-ui, sans-serif; color: var(--muted); }
+.unlock { border-top: 1px solid var(--line); padding: 10px 0; }
+.unlock:first-of-type { border-top: 0; }
+.unlock.done .unlock-name { color: var(--muted); text-decoration: line-through; }
+.unlock-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; cursor: pointer; }
+.unlock-head input { width: 16px; height: 16px; accent-color: var(--green); }
+.unlock-name { font-weight: 600; }
+.badge.owned-badge { color: var(--green); border-color: #2f5a35; }
+.badge.conf-medium { color: var(--yellow); border-color: #5a4a1e; }
+.badge.conf-low { color: var(--curse); border-color: #6b3a3a; }
+.steps { margin: 6px 0 4px 24px; padding: 0; display: grid; gap: 3px; }
+.steps li { padding-left: 2px; }
+.reward { margin: 4px 0 0 24px; font-size: 13px; }
+.unlock .why, .unlock .src { margin: 2px 0 0 24px; }
+.src { font-size: 12px; color: var(--muted); }
+.src a { color: var(--blue); }
 
 .more { text-align: center; padding-bottom: 24px; }
 .empty { grid-column: 1 / -1; color: var(--muted); text-align: center; padding: 40px 0; }
