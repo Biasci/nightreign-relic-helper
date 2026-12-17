@@ -118,7 +118,9 @@ code { background: var(--panel-2); border-radius: 4px; padding: 0 4px; font-size
 .badge.junk { color: var(--text); border-color: var(--line); }
 .badge.duplicate { background: #3a2424; border-color: #6b3a3a; }
 .badge.dominated { background: #3a2f1c; border-color: #6b5530; }
-.badge.weak { background: #262433; border-color: #45405a; }
+.badge.surplus { background: #262433; border-color: #45405a; }
+.relic .keep { margin-top: 6px; font-size: 12px; color: var(--green); }
+.relic .keep b { font-weight: 600; }
 
 .score {
   display: inline-block; min-width: 18px; margin-right: 6px; padding: 0 4px;

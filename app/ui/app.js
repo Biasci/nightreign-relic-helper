@@ -13,7 +13,9 @@ const state = {
   tab: "relics",
   sync: { key: "searching", cls: "" },
   filters: { text: "", color: "all", kind: "all", character: "" },
-  junk: { kind: "all", threshold: Number(load("threshold", 5)), solo: load("solo", "1") === "1" },
+  // threshold = quante reliquie tenere per personaggio, effetto e colore.
+  junk: { kind: "all", threshold: Number(load("keepN", 2)), solo: load("solo", "1") === "1" },
+  keep: new Map(),
 };
 
 const $ = (sel) => document.querySelector(sel);
@@ -104,6 +106,7 @@ async function loadRelics(force = false) {
     state.mtime = mtime;
     state.relics = relics;
     state.byUid = new Map(relics.map((r) => [r.uid, r]));
+    computeKeep();
     setSync("synced", "live", timeOf(mtime));
     render();
   } catch (err) {
@@ -147,10 +150,43 @@ async function poll() {
   }
 }
 
+// Voto minimo perché un effetto conti come "utile" (B nella ricerca).
+const USEFUL_SCORE = 3;
+const baseName = (name) => name.replace(/\s*\+\d+$/, "");
+
+// Per ogni personaggio e ogni effetto utile, le N reliquie migliori di ogni colore (e tipo) che lo
+// portano sono "da tenere". Ogni reliquia tenuta ricorda il motivo migliore (posizione più alta).
+// Doppioni e superate restano fuori: hanno già una reliquia equivalente o migliore.
+function computeKeep() {
+  const n = state.junk.threshold;
+  const keep = new Map();
+  const pool = state.relics.filter((r) => !r.verdict);
+  for (const who of Object.keys(state.characters)) {
+    const groups = new Map();
+    for (const r of pool) {
+      r.effects.forEach((e, i) => {
+        if (r.effect_scores[i] < USEFUL_SCORE || !appliesTo(e, who)) return;
+        const key = `${baseName(e.name_en)}|${r.deep}|${r.color}`;
+        if (!groups.has(key)) groups.set(key, { effect: e, relics: [] });
+        groups.get(key).relics.push(r);
+      });
+    }
+    for (const { effect, relics } of groups.values()) {
+      relics.sort((a, b) => b.scores[who] - a.scores[who] || b.order - a.order);
+      relics.slice(0, n).forEach((r, i) => {
+        const prev = keep.get(r.uid);
+        if (!prev || i < prev.rank - 1) keep.set(r.uid, { rank: i + 1, effect, who });
+      });
+    }
+  }
+  state.keep = keep;
+}
+
 // Motivo per buttare la reliquia, oppure null.
 function verdictOf(relic) {
+  if (!relic.salable) return null; // reliquia unica: il gioco non la fa vendere
   if (relic.verdict) return relic.verdict;
-  if (relic.best < state.junk.threshold && relic.top_effect < 4) return { kind: "weak" };
+  if (!state.keep.has(relic.uid)) return { kind: "surplus" };
   return null;
 }
 
@@ -216,10 +252,15 @@ function reasonOf(relic, verdict) {
     return `${t.reasonDominated(keep.deep)}
       <div class="keeper ${keep.color}"><b>${esc(nm(keep))}</b><ul>${effectList(keep, false)}</ul></div>`;
   }
-  const n = relic.best_for.length;
-  const who = n === Object.keys(state.characters).length ? t.anyCharacter
-    : n > 3 ? t.nCharacters(n) : t.withCharacters(relic.best_for.map(charName).join(", "));
-  return t.reasonWeak(relic.best, who, state.junk.threshold);
+  return t.reasonSurplus(state.junk.threshold, relic.effect_scores.some((s) => s >= USEFUL_SCORE));
+}
+
+// Perché una reliquia va tenuta: il suo posto migliore tra quelle con lo stesso effetto utile.
+function keepReason(relic) {
+  const k = state.keep.get(relic.uid);
+  if (!k || relic.verdict) return "";
+  const t = T();
+  return `<div class="keep">${t.keepReason(k.rank, t.colorWord[relic.color], esc(nm(k.effect)), esc(charName(k.who)))}</div>`;
 }
 
 function relicCard(r) {
@@ -236,7 +277,7 @@ function relicCard(r) {
       <div class="pos" title="${esc(t.gridHelp)}">${gridPos(r)}</div>
       <h3><span>${highlight(nm(r))}</span><span class="badges">${badges}</span></h3>
       <ul>${effectList(r, state.tab === "junk")}</ul>
-      ${verdict ? `<div class="reason">${reasonOf(r, verdict)}</div>` : ""}
+      ${verdict ? `<div class="reason">${reasonOf(r, verdict)}</div>` : keepReason(r)}
     </article>`;
 }
 
@@ -252,7 +293,7 @@ function render() {
     const count = (k) => junk.filter((r) => verdictOf(r).kind === k).length;
     $("#nDuplicate").textContent = count("duplicate");
     $("#nDominated").textContent = count("dominated");
-    $("#nWeak").textContent = count("weak");
+    $("#nSurplus").textContent = count("surplus");
     list = state.junk.kind === "all" ? junk : junk.filter((r) => verdictOf(r).kind === state.junk.kind);
     summary = t.junkSummary(junk.length, total) + (list.length !== junk.length ? t.shownCount(list.length) : "");
   } else {
@@ -323,7 +364,8 @@ $("#thresholdValue").textContent = state.junk.threshold;
 $("#threshold").addEventListener("input", (e) => {
   state.junk.threshold = Number(e.target.value);
   $("#thresholdValue").textContent = e.target.value;
-  save("threshold", e.target.value);
+  save("keepN", e.target.value);
+  computeKeep();
   refilter();
 });
 $("#solo").checked = state.junk.solo;

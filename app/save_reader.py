@@ -46,6 +46,7 @@ class Relic:
     order: int = 0  # posizione nell'inventario (più alto = più recente)
     slot: int = 0  # posizione nella griglia del gioco (normali e profonde contano a parte)
     slot_color: int = 0  # posizione con il filtro per colore attivo nel gioco
+    salable: bool = True  # le reliquie uniche non si possono vendere
     unknown: bool = False
 
 
@@ -119,6 +120,7 @@ def parse_relics(data: bytes, game: GameData):
             name_en=info["name_en"] if info else f"Unknown relic ({item_id})",
             color=info["color"] if info else "unknown",
             deep=info["deep"] if info else False,
+            salable=info.get("salable", True) if info else True,
             order=owned[uid],
             unknown=info is None,
         )

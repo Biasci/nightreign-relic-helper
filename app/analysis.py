@@ -134,5 +134,6 @@ def analyze(relics, characters, ratings):
     for r in relics:
         for key in ("_levels", "_curse"):
             del r[key]
-        r["verdict"] = verdicts.get(r["uid"])
+        # Le reliquie uniche non si possono vendere: non ha senso consigliare di buttarle.
+        r["verdict"] = verdicts.get(r["uid"]) if r.get("salable", True) else None
     return relics

@@ -90,6 +90,8 @@ def main(resources):
             "color": COLORS.get(int(row["relicColor"]), "unknown"),
             "deep": row["isDeepRelic"] == "1",
             "slots": slots,
+            # Le reliquie uniche (dei boss, dei ricordi) non si possono vendere.
+            "salable": row["isSalable"] == "1",
         }
 
     OUT.mkdir(exist_ok=True)
