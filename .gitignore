@@ -10,3 +10,7 @@ dist_new/
 *.co2
 *.bak
 .claude/
+
+# DLL compilata e log: si ricreano con mods/relic-limit/build.bat
+mods/relic-limit/*.dll
+mods/relic-limit/*.log
