@@ -87,6 +87,17 @@ function unlockItem(item) {
     </article>`;
 }
 
+function groupGuide(g) {
+  const t = T();
+  const link = g.guide?.url
+    ? `<a class="guide-link" href="${esc(g.guide.url)}" target="_blank" rel="noopener">${esc(t.guideImages(g.guide.site || ""))} ↗</a>`
+    : "";
+  const rows = (g.chapters || [])
+    .map((c) => `<li><b>${esc(t.chapterShort(c.ch))}</b> ${highlightText(tx(c))}</li>`).join("");
+  const path = rows ? `<details class="chapters"><summary>${esc(t.chapterPath)}</summary><ul>${rows}</ul></details>` : "";
+  return link || path ? `<div class="group-guide">${link}${path}</div>` : "";
+}
+
 function highlightText(text) {
   let html = esc(text);
   for (const w of state.unlockText.split(/\s+/).filter(Boolean)) {
@@ -127,6 +138,7 @@ async function renderUnlocks() {
     const who = g.character && g.character !== "all" ? ` <span class="who">${esc(charName(g.character))}</span>` : "";
     return `<section class="char-sec unlock-group">
       <h2>${esc(tx(g.name))}${who} ${progressBar(done, g.items.length)}</h2>
+      ${groupGuide(g)}
       ${items.map(unlockItem).join("")}
     </section>`;
   }).join("");

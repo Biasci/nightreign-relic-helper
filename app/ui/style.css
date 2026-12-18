@@ -223,3 +223,10 @@ button.link:hover { color: var(--gold); }
   .top, .filters, .summary, .grid { padding-left: 16px; padding-right: 16px; }
   .grid { grid-template-columns: 1fr; }
 }
+.group-guide { display: flex; flex-direction: column; gap: 6px; margin: 0 0 8px; }
+.guide-link { align-self: flex-start; color: var(--gold); font-weight: 600; text-decoration: none; }
+.guide-link:hover { text-decoration: underline; }
+.chapters summary { cursor: pointer; color: var(--muted); }
+.chapters ul { margin: 6px 0 0; padding-left: 18px; }
+.chapters li { margin: 2px 0; }
+.chapters li b { color: var(--gold); font-weight: 600; margin-right: 4px; }

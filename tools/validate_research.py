@@ -116,6 +116,13 @@ def check_unlocks():
         bilingual(c.get("name"), f"unlocks {c.get('id')}.name")
         for g in c.get("groups", []):
             bilingual(g.get("name"), f"unlocks {c.get('id')} gruppo")
+            guide = g.get("guide")
+            if guide is not None and not str(guide.get("url", "")).startswith("https://"):
+                errors.append(f"unlocks {c.get('id')} gruppo: 'guide.url' deve essere https")
+            for i, ch in enumerate(g.get("chapters", [])):
+                if not ch.get("ch"):
+                    errors.append(f"unlocks {c.get('id')} gruppo: chapters[{i}] senza 'ch'")
+                bilingual(ch, f"unlocks {c.get('id')} gruppo chapters[{i}]")
             for it in g.get("items", []):
                 where = f"unlocks {it.get('id')}"
                 if not it.get("id") or it["id"] in ids:

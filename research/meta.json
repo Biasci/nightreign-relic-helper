@@ -1,7 +1,11 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "game_version": "1.03.5 (hotfix 2026-03-31); ultimo bilanciamento 1.03.2 / regolamento 1.03.4 (2026-01-15). Nessuna patch successiva (Steam News API, wiki.gg, Fextralife e Bandai Namco controllati il 2026-12-15).",
   "changes": [
+    {
+      "it": "Missioni Ricordo: per ogni personaggio il percorso dei capitoli (cosa sblocca ciascuno) e il link alla guida Game8 con le immagini dei punti.",
+      "en": "Remembrance quests: per-character chapter path (what unlocks each one) and a link to the Game8 guide with location images."
+    },
     {
       "it": "Nuova pagina Sblocchi: personaggi, missioni dei ricordi capitolo per capitolo, calici, reliquie uniche, abiti, gesti e modalità, con i passi per ottenerli (250 voci, 41 fonti).",
       "en": "New Unlocks page: characters, remembrance quests chapter by chapter, vessels, unique relics, garb, gestures and modes, with steps to get them (250 entries, 41 sources)."

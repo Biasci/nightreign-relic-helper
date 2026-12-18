@@ -88,6 +88,8 @@ tier list: S = 5, A = 4, B = 3, C = 2, inutile = 0-1. Non cambiare la struttura 
      "name": {"it": "...", "en": "..."},
      "groups": [
        {"name": {"it": "...", "en": "..."}, "character": "Wylder | ... | all",
+        "guide": {"url": "https://...", "site": "Game8", "source": 42},
+        "chapters": [{"ch": "1", "it": "...", "en": "..."}],
         "items": [
           {"id": "id-unico-in-kebab-case",
            "name": {"it": "...", "en": "..."},
@@ -108,6 +110,9 @@ tier list: S = 5, A = 4, B = 3, C = 2, inutile = 0-1. Non cambiare la struttura 
 **Non cambiare gli `id` delle voci esistenti**: l'app li usa per ricordare cosa l'utente ha già
 spuntato. Per le missioni dei ricordi: un gruppo per personaggio, una voce per capitolo, in ordine.
 `relic` permette all'app di spuntare da sola le reliquie che l'utente possiede.
+Nei gruppi dei ricordi `guide` è il link alla guida del personaggio con le immagini (oggi Game8)
+e `chapters` è il percorso dei capitoli (cosa sblocca ciascuno): tienili e aggiornali, scrivendo i
+testi con parole tue. Non copiare testi o immagini dalle guide: metti il link.
 
 ### `meta.json`
 

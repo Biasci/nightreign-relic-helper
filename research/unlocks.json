@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "categories": [
   {
    "id": "characters",
@@ -405,7 +405,9 @@
        "sources": [
         1,
         18,
-        28
+        28,
+        43,
+        42
        ]
       },
       {
@@ -444,7 +446,9 @@
        "sources": [
         1,
         18,
-        28
+        28,
+        43,
+        42
        ]
       },
       {
@@ -489,7 +493,9 @@
         1,
         18,
         28,
-        31
+        31,
+        43,
+        42
        ]
       },
       {
@@ -525,8 +531,62 @@
        "sources": [
         1,
         18,
-        19
+        19,
+        43,
+        42
        ]
+      }
+     ],
+     "guide": {
+      "url": "https://game8.co/games/Elden-Ring-Nightreign/archives/525605",
+      "site": "Game8",
+      "source": 43
+     },
+     "chapters": [
+      {
+       "ch": "1",
+       "it": "Disponibile da subito.",
+       "en": "Available from the start."
+      },
+      {
+       "ch": "2",
+       "it": "Frammenti di memoria dalle spedizioni, oppure sconfiggi Tricephalos.",
+       "en": "Memory Fragments from expeditions, or defeat Tricephalos."
+      },
+      {
+       "ch": "3",
+       "it": "Missione: trova la cote in Limveld → Slate Whetstone.",
+       "en": "Quest: find the whetstone in Limveld → Slate Whetstone."
+      },
+      {
+       "ch": "4",
+       "it": "Fai spedizioni per i frammenti di memoria.",
+       "en": "Run expeditions for Memory Fragments."
+      },
+      {
+       "ch": "5",
+       "it": "Missione: parla con il Servitore di ferro → Wylder's Chalice.",
+       "en": "Quest: talk to the Iron Menial → Wylder's Chalice."
+      },
+      {
+       "ch": "6",
+       "it": "Sconfiggi 4 Signori della Notte diversi.",
+       "en": "Defeat 4 different Nightlords."
+      },
+      {
+       "ch": "7",
+       "it": "Missione: trova la Silver Tear in Limveld → reliquia + abito Ricordo.",
+       "en": "Quest: find the Silver Tear in Limveld → relic + Remembrance garb."
+      },
+      {
+       "ch": "8",
+       "it": "Si apre da solo dopo la missione precedente.",
+       "en": "Opens by itself after the previous quest."
+      },
+      {
+       "ch": "9",
+       "it": "Finale: sconfiggi Heolstor con la Silver Tear equipaggiata → The Wylder's Earring.",
+       "en": "Finale: defeat Heolstor with the Silver Tear equipped → The Wylder's Earring."
       }
      ]
     },
@@ -570,7 +630,9 @@
        "sources": [
         2,
         18,
-        28
+        28,
+        44,
+        42
        ]
       },
       {
@@ -609,7 +671,9 @@
        "sources": [
         2,
         18,
-        28
+        28,
+        44,
+        42
        ]
       },
       {
@@ -645,7 +709,9 @@
        "sources": [
         2,
         18,
-        28
+        28,
+        44,
+        42
        ]
       },
       {
@@ -690,8 +756,67 @@
         2,
         18,
         20,
-        28
+        28,
+        44,
+        42
        ]
+      }
+     ],
+     "guide": {
+      "url": "https://game8.co/games/Elden-Ring-Nightreign/archives/525841",
+      "site": "Game8",
+      "source": 44
+     },
+     "chapters": [
+      {
+       "ch": "1",
+       "it": "Disponibile da subito.",
+       "en": "Available from the start."
+      },
+      {
+       "ch": "2",
+       "it": "Fai spedizioni per i frammenti di memoria.",
+       "en": "Run expeditions for Memory Fragments."
+      },
+      {
+       "ch": "3",
+       "it": "Sconfiggi un Signore della Notte.",
+       "en": "Defeat a Nightlord."
+      },
+      {
+       "ch": "4",
+       "it": "Missione: sconfiggi il Cracked Golem in Limveld → Stone Stake.",
+       "en": "Quest: defeat the Cracked Golem in Limveld → Stone Stake."
+      },
+      {
+       "ch": "5",
+       "it": "Sconfiggi un Signore della Notte.",
+       "en": "Defeat a Nightlord."
+      },
+      {
+       "ch": "6",
+       "it": "Missione: il Mercante errante spettrale, scegli di eliminarlo → Guardian's Chalice.",
+       "en": "Quest: the ghostly Wandering Merchant, choose to eliminate him → Guardian's Chalice."
+      },
+      {
+       "ch": "7",
+       "it": "Missione: compra il tomo dal Scale-Bearing Merchant per 10.000 rune → Third Volume.",
+       "en": "Quest: buy the tome from the Scale-Bearing Merchant for 10,000 runes → Third Volume."
+      },
+      {
+       "ch": "8",
+       "it": "Si apre alla fine del cap. 7. Per il cap. 9 serve il Revenant sbloccato; se non arriva, batti un Signore (es. Night Aspect) per un frammento sicuro.",
+       "en": "Opens after ch. 7. Ch. 9 needs Revenant unlocked; if it doesn't show, beat a Nightlord (e.g. Night Aspect) for a guaranteed fragment."
+      },
+      {
+       "ch": "9",
+       "it": "Missione finale: libro nella biblioteca ovest + parla con la Reclusa → Witch's Brooch + abito Ricordo.",
+       "en": "Final quest: book in the west library + talk to the Recluse → Witch's Brooch + Remembrance garb."
+      },
+      {
+       "ch": "10",
+       "it": "Conclusione, si apre da sola.",
+       "en": "Conclusion, opens by itself."
       }
      ]
     },
@@ -731,7 +856,9 @@
        "sources": [
         3,
         18,
-        28
+        28,
+        45,
+        42
        ]
       },
       {
@@ -768,7 +895,9 @@
         3,
         18,
         28,
-        31
+        31,
+        45,
+        42
        ]
       },
       {
@@ -795,8 +924,52 @@
        "sources": [
         3,
         18,
-        28
+        28,
+        45,
+        42
        ]
+      }
+     ],
+     "guide": {
+      "url": "https://game8.co/games/Elden-Ring-Nightreign/archives/525679",
+      "site": "Game8",
+      "source": 45
+     },
+     "chapters": [
+      {
+       "ch": "1-2",
+       "it": "Fai spedizioni per i frammenti di memoria.",
+       "en": "Run expeditions for Memory Fragments."
+      },
+      {
+       "ch": "3",
+       "it": "Frammenti di memoria; per il cap. 4 può servire battere un Signore della Notte.",
+       "en": "Memory Fragments; ch. 4 may need a Nightlord kill."
+      },
+      {
+       "ch": "4",
+       "it": "Missione: sconfiggi il Night Huntsman e porta la Traitor's Letter alla Sacerdotessa → Ironeye's Chalice + Cracked Sealing Wax.",
+       "en": "Quest: defeat the Night Huntsman and bring the Traitor's Letter to the Priestess → Ironeye's Chalice + Cracked Sealing Wax."
+      },
+      {
+       "ch": "5",
+       "it": "Sconfiggi 4 Signori della Notte diversi.",
+       "en": "Defeat 4 different Nightlords."
+      },
+      {
+       "ch": "6",
+       "it": "Missione: sconfiggi Fulghor (Darkdrift Knight) → Edge of Order.",
+       "en": "Quest: defeat Fulghor (Darkdrift Knight) → Edge of Order."
+      },
+      {
+       "ch": "7",
+       "it": "Finale: sconfiggi Heolstor e scegli 'Clench dagger' → abito Ricordo.",
+       "en": "Finale: defeat Heolstor and choose 'Clench dagger' → Remembrance garb."
+      },
+      {
+       "ch": "8",
+       "it": "Si apre da solo dopo la missione precedente.",
+       "en": "Opens by itself after the previous quest."
       }
      ]
     },
@@ -840,7 +1013,9 @@
        "sources": [
         4,
         18,
-        28
+        28,
+        46,
+        42
        ]
       },
       {
@@ -875,7 +1050,9 @@
        "sources": [
         4,
         18,
-        28
+        28,
+        46,
+        42
        ]
       },
       {
@@ -915,7 +1092,9 @@
        "sources": [
         4,
         18,
-        28
+        28,
+        46,
+        42
        ]
       },
       {
@@ -951,8 +1130,62 @@
        "sources": [
         4,
         18,
-        28
+        28,
+        46,
+        42
        ]
+      }
+     ],
+     "guide": {
+      "url": "https://game8.co/games/Elden-Ring-Nightreign/archives/525683",
+      "site": "Game8",
+      "source": 46
+     },
+     "chapters": [
+      {
+       "ch": "1",
+       "it": "Si apre sbloccando la Duchessa con l'Old Pocketwatch.",
+       "en": "Opens when you unlock the Duchess with the Old Pocketwatch."
+      },
+      {
+       "ch": "2",
+       "it": "Fai spedizioni per i frammenti di memoria.",
+       "en": "Run expeditions for Memory Fragments."
+      },
+      {
+       "ch": "3",
+       "it": "Missione: parla con gli altri Notturni, poi prendi la Golden Dew in spedizione → Golden Dew.",
+       "en": "Quest: talk to the other Nightfarers, then get the Golden Dew on an expedition → Golden Dew."
+      },
+      {
+       "ch": "4",
+       "it": "Sconfiggi un Signore della Notte.",
+       "en": "Defeat a Nightlord."
+      },
+      {
+       "ch": "5",
+       "it": "Missione: parla con Selvaggio, poi con il Servitore di ferro → Duchess' Chalice.",
+       "en": "Quest: talk to Wylder, then the Iron Menial → Duchess' Chalice."
+      },
+      {
+       "ch": "6",
+       "it": "Missione: Predone, Weathervane's Words in spedizione, duello con la Revenant → Crown Medal.",
+       "en": "Quest: Raider, Weathervane's Words on an expedition, duel the Revenant → Crown Medal."
+      },
+      {
+       "ch": "7",
+       "it": "Sconfiggi 4 Signori della Notte diversi.",
+       "en": "Defeat 4 different Nightlords."
+      },
+      {
+       "ch": "8",
+       "it": "Missione finale: benedici la moneta di ferro, poi Servitore e Selvaggio → Blessed Iron Coin + abito Ricordo.",
+       "en": "Final quest: bless the iron coin, then Iron Menial and Wylder → Blessed Iron Coin + Remembrance garb."
+      },
+      {
+       "ch": "9",
+       "it": "Conclusione.",
+       "en": "Conclusion."
       }
      ]
     },
@@ -992,7 +1225,9 @@
        "sources": [
         5,
         28,
-        31
+        31,
+        47,
+        42
        ]
       },
       {
@@ -1022,7 +1257,9 @@
        "confidence": "high",
        "sources": [
         5,
-        28
+        28,
+        47,
+        42
        ]
       },
       {
@@ -1062,8 +1299,57 @@
        "sources": [
         5,
         28,
-        31
+        31,
+        47,
+        42
        ]
+      }
+     ],
+     "guide": {
+      "url": "https://game8.co/games/Elden-Ring-Nightreign/archives/525610",
+      "site": "Game8",
+      "source": 47
+     },
+     "chapters": [
+      {
+       "ch": "1",
+       "it": "Disponibile da subito; sconfiggi Tricephalos per il cap. 2.",
+       "en": "Available from the start; defeat Tricephalos for ch. 2."
+      },
+      {
+       "ch": "2",
+       "it": "Missione: Onestrike Gladiator → Torn Braided Cord.",
+       "en": "Quest: Onestrike Gladiator → Torn Braided Cord."
+      },
+      {
+       "ch": "3",
+       "it": "Fai spedizioni per i frammenti di memoria.",
+       "en": "Run expeditions for Memory Fragments."
+      },
+      {
+       "ch": "4",
+       "it": "Missione: Blinding Elder Lion → Raider's Chalice.",
+       "en": "Quest: Blinding Elder Lion → Raider's Chalice."
+      },
+      {
+       "ch": "5",
+       "it": "Sconfiggi il tuo 2° Signore della Notte.",
+       "en": "Defeat your 2nd Nightlord."
+      },
+      {
+       "ch": "6",
+       "it": "Sconfiggi il tuo 3° Signore della Notte.",
+       "en": "Defeat your 3rd Nightlord."
+      },
+      {
+       "ch": "7",
+       "it": "Missione finale: White Horn → Black Claw Necklace + abito Ricordo.",
+       "en": "Final quest: White Horn → Black Claw Necklace + Remembrance garb."
+      },
+      {
+       "ch": "8",
+       "it": "Si apre da solo dopo la missione precedente.",
+       "en": "Opens by itself after the previous quest."
       }
      ]
     },
@@ -1107,7 +1393,9 @@
        "sources": [
         6,
         28,
-        31
+        31,
+        48,
+        42
        ]
       },
       {
@@ -1141,7 +1429,9 @@
        "confidence": "high",
        "sources": [
         6,
-        28
+        28,
+        48,
+        42
        ]
       },
       {
@@ -1177,8 +1467,47 @@
        "sources": [
         6,
         28,
-        31
+        31,
+        48,
+        42
        ]
+      }
+     ],
+     "guide": {
+      "url": "https://game8.co/games/Elden-Ring-Nightreign/archives/525617",
+      "site": "Game8",
+      "source": 48
+     },
+     "chapters": [
+      {
+       "ch": "1",
+       "it": "Sblocca la Revenant e batti un Signore della Notte con chiunque. Missione: Tricephalos o Darkdrift Knight per il Blade of Night Fragment → Small Makeup Brush.",
+       "en": "Unlock Revenant and beat a Nightlord with anyone. Quest: Tricephalos or Darkdrift Knight for the Blade of Night Fragment → Small Makeup Brush."
+      },
+      {
+       "ch": "2-4",
+       "it": "Fai spedizioni per i frammenti di memoria.",
+       "en": "Run expeditions for Memory Fragments."
+      },
+      {
+       "ch": "5",
+       "it": "Missione: sconfiggi la Corrosion → Revenant's Chalice.",
+       "en": "Quest: defeat the Corrosion → Revenant's Chalice."
+      },
+      {
+       "ch": "6",
+       "it": "Sconfiggi un Signore della Notte.",
+       "en": "Defeat a Nightlord."
+      },
+      {
+       "ch": "7",
+       "it": "Missione finale: sconfiggi il Contaminant → Old Portrait + abito Ricordo.",
+       "en": "Final quest: defeat the Contaminant → Old Portrait + Remembrance garb."
+      },
+      {
+       "ch": "8",
+       "it": "Si apre da solo dopo la missione precedente.",
+       "en": "Opens by itself after the previous quest."
       }
      ]
     },
@@ -1217,7 +1546,9 @@
        "sources": [
         7,
         28,
-        31
+        31,
+        49,
+        42
        ]
       },
       {
@@ -1253,7 +1584,9 @@
        "sources": [
         7,
         28,
-        31
+        31,
+        49,
+        42
        ]
       },
       {
@@ -1289,7 +1622,9 @@
        "sources": [
         7,
         28,
-        31
+        31,
+        49,
+        42
        ]
       },
       {
@@ -1324,8 +1659,52 @@
        "sources": [
         7,
         31,
-        18
+        18,
+        49,
+        42
        ]
+      }
+     ],
+     "guide": {
+      "url": "https://game8.co/games/Elden-Ring-Nightreign/archives/525612",
+      "site": "Game8",
+      "source": 49
+     },
+     "chapters": [
+      {
+       "ch": "1",
+       "it": "Disponibile da subito; sconfiggi un Signore della Notte per andare avanti.",
+       "en": "Available from the start; defeat a Nightlord to continue."
+      },
+      {
+       "ch": "2",
+       "it": "Missione: Night-Swallowed Golden Hippopotamus → Recluse's Chalice.",
+       "en": "Quest: Night-Swallowed Golden Hippopotamus → Recluse's Chalice."
+      },
+      {
+       "ch": "3-4",
+       "it": "Missione: ottieni il Vestige of Night → reliquia.",
+       "en": "Quest: obtain the Vestige of Night → relic."
+      },
+      {
+       "ch": "5",
+       "it": "Sconfiggi in totale 4 Signori della Notte diversi.",
+       "en": "Defeat 4 different Nightlords in total."
+      },
+      {
+       "ch": "6",
+       "it": "Missione: ottieni la Bone-Like Stone → reliquia.",
+       "en": "Quest: obtain the Bone-Like Stone → relic."
+      },
+      {
+       "ch": "7",
+       "it": "Si apre da solo; sconfiggi il Night Aspect per andare avanti.",
+       "en": "Opens by itself; defeat the Night Aspect to continue."
+      },
+      {
+       "ch": "8",
+       "it": "Finale: interagisci con il neonato durante il finale → abito Ricordo.",
+       "en": "Finale: interact with the infant during the ending → Remembrance garb."
       }
      ]
     },
@@ -1369,7 +1748,9 @@
        "sources": [
         8,
         28,
-        31
+        31,
+        50,
+        42
        ]
       },
       {
@@ -1402,16 +1783,50 @@
         "en": "Remembrance garb (Executor) + Golden Sprout relic"
        },
        "notes": {
-        "it": "GameWith attribuisce il Golden Sprout al cap. 2: è un errore isolato; Eldenpedia e Fextralife lo danno alla seconda missione (cap. 6).",
-        "en": "GameWith attributes the Golden Sprout to ch. 2: an outlier; Eldenpedia and Fextralife give it for the 2nd quest (ch. 6)."
+        "it": "GameWith attribuisce il Golden Sprout al cap. 2: è un errore isolato; Eldenpedia e Fextralife lo danno alla seconda missione (cap. 6). Panoramica Game8: i cap. 5-6 si aprono sconfiggendo Caligo.",
+        "en": "GameWith attributes the Golden Sprout to ch. 2: an outlier; Eldenpedia and Fextralife give it for the 2nd quest (ch. 6). Game8 overview: ch. 5-6 open after defeating Caligo."
        },
        "confidence": "high",
        "sources": [
         8,
         19,
         28,
-        31
+        31,
+        50,
+        42
        ]
+      }
+     ],
+     "guide": {
+      "url": "https://game8.co/games/Elden-Ring-Nightreign/archives/525613",
+      "site": "Game8",
+      "source": 50
+     },
+     "chapters": [
+      {
+       "ch": "1",
+       "it": "Disponibile da subito.",
+       "en": "Available from the start."
+      },
+      {
+       "ch": "2",
+       "it": "Missione: trova i fiori in Limveld → Executor's Chalice + Blessed Flowers.",
+       "en": "Quest: find the flowers in Limveld → Executor's Chalice + Blessed Flowers."
+      },
+      {
+       "ch": "3-4",
+       "it": "Frammenti di memoria; sconfiggi Caligo per aprire i cap. 5-6.",
+       "en": "Memory Fragments; defeat Caligo to open ch. 5-6."
+      },
+      {
+       "ch": "5-6",
+       "it": "Missione finale: Erdtree Avatar e Golden Sprout → reliquia + abito Ricordo.",
+       "en": "Final quest: Erdtree Avatar and Golden Sprout → relic + Remembrance garb."
+      },
+      {
+       "ch": "7",
+       "it": "Si apre da solo dopo la missione precedente.",
+       "en": "Opens by itself after the previous quest."
       }
      ]
     },
@@ -1451,15 +1866,17 @@
         "en": "Scholar's Chalice"
        },
        "notes": {
-        "it": "Fextralife lo chiama 'capitolo 1', ma Eldenpedia, Sportskeeda e la pagina Vessels di Fextralife indicano il capitolo 3.",
-        "en": "Fextralife's Scholar page says 'chapter 1', but Eldenpedia, Sportskeeda and Fextralife's Vessels page say chapter 3."
+        "it": "Fextralife lo chiama 'capitolo 1', ma Eldenpedia, Sportskeeda e la pagina Vessels di Fextralife indicano il capitolo 3. Game8 descrive il luogo come una camera sotterranea sotto la palude.",
+        "en": "Fextralife's Scholar page says 'chapter 1', but Eldenpedia, Sportskeeda and Fextralife's Vessels page say chapter 3. Game8 describes the spot as an underground chamber below the marsh."
        },
        "confidence": "medium",
        "sources": [
         18,
         9,
         11,
-        37
+        37,
+        51,
+        42
        ]
       },
       {
@@ -1495,7 +1912,9 @@
        "sources": [
         9,
         18,
-        19
+        19,
+        51,
+        42
        ]
       },
       {
@@ -1536,8 +1955,57 @@
         9,
         18,
         19,
-        37
+        37,
+        51,
+        42
        ]
+      }
+     ],
+     "guide": {
+      "url": "https://game8.co/games/Elden-Ring-Nightreign/archives/569320",
+      "site": "Game8",
+      "source": 51
+     },
+     "chapters": [
+      {
+       "ch": "1",
+       "it": "Si apre sbloccando l'Erudito.",
+       "en": "Opens when you unlock the Scholar."
+      },
+      {
+       "ch": "2",
+       "it": "Fai spedizioni per i frammenti di memoria.",
+       "en": "Run expeditions for Memory Fragments."
+      },
+      {
+       "ch": "3",
+       "it": "Missione: esplora la camera sotterranea → Scholar's Chalice.",
+       "en": "Quest: search the underground chamber → Scholar's Chalice."
+      },
+      {
+       "ch": "4",
+       "it": "Fai spedizioni per i frammenti di memoria.",
+       "en": "Run expeditions for Memory Fragments."
+      },
+      {
+       "ch": "5",
+       "it": "Missione: indaga nella Great Hollow → Cleansing Tear.",
+       "en": "Quest: investigate the Great Hollow → Cleansing Tear."
+      },
+      {
+       "ch": "6",
+       "it": "Si apre da solo dopo la missione precedente.",
+       "en": "Opens by itself after the previous quest."
+      },
+      {
+       "ch": "7",
+       "it": "Sconfiggi i Balancers.",
+       "en": "Defeat the Balancers."
+      },
+      {
+       "ch": "8",
+       "it": "Missione finale: spedizione Dreglord → Note \"My Dear Successor\" + abito Ricordo.",
+       "en": "Final quest: Dreglord expedition → Note \"My Dear Successor\" + Remembrance garb."
       }
      ]
     },
@@ -1585,7 +2053,9 @@
        "sources": [
         10,
         18,
-        30
+        30,
+        52,
+        42
        ]
       },
       {
@@ -1624,7 +2094,9 @@
        "sources": [
         10,
         18,
-        30
+        30,
+        52,
+        42
        ]
       },
       {
@@ -1664,8 +2136,52 @@
        "sources": [
         10,
         18,
-        30
+        30,
+        52,
+        42
        ]
+      }
+     ],
+     "guide": {
+      "url": "https://game8.co/games/Elden-Ring-Nightreign/archives/569317",
+      "site": "Game8",
+      "source": 52
+     },
+     "chapters": [
+      {
+       "ch": "1",
+       "it": "Disponibile da subito.",
+       "en": "Available from the start."
+      },
+      {
+       "ch": "2",
+       "it": "Sconfiggi almeno un Signore della Notte.",
+       "en": "Defeat at least one Nightlord."
+      },
+      {
+       "ch": "3",
+       "it": "Missione: sconfiggi i Notturni → Leather Monocle Case.",
+       "en": "Quest: defeat the Nightfarers → Leather Monocle Case."
+      },
+      {
+       "ch": "4",
+       "it": "Fai spedizioni per i frammenti di memoria.",
+       "en": "Run expeditions for Memory Fragments."
+      },
+      {
+       "ch": "5",
+       "it": "Missione: trova l'Erudito → Undertaker's Chalice.",
+       "en": "Quest: find the Scholar → Undertaker's Chalice."
+      },
+      {
+       "ch": "6",
+       "it": "Si apre da solo dopo la missione precedente.",
+       "en": "Opens by itself after the previous quest."
+      },
+      {
+       "ch": "7",
+       "it": "Finale nascosto: sconfiggi Heolstor → Glass Necklace + abito Ricordo.",
+       "en": "Hidden finale: defeat Heolstor → Glass Necklace + Remembrance garb."
       }
      ]
     }
@@ -7475,6 +7991,61 @@
    "id": 41,
    "title": "Bandai Namco – Patch Notes 1.03.2",
    "url": "https://www.bandainamcoent.com/news/elden-ring-nightreign-patch-notes-version-1-03-2"
+  },
+  {
+   "id": 42,
+   "title": "Game8 – All Remembrance quests and objectives",
+   "url": "https://game8.co/games/Elden-Ring-Nightreign/archives/523385"
+  },
+  {
+   "id": 43,
+   "title": "Game8 – Wylder Remembrance quest guide (with images)",
+   "url": "https://game8.co/games/Elden-Ring-Nightreign/archives/525605"
+  },
+  {
+   "id": 44,
+   "title": "Game8 – Guardian Remembrance quest guide (with images)",
+   "url": "https://game8.co/games/Elden-Ring-Nightreign/archives/525841"
+  },
+  {
+   "id": 45,
+   "title": "Game8 – Ironeye Remembrance quest guide (with images)",
+   "url": "https://game8.co/games/Elden-Ring-Nightreign/archives/525679"
+  },
+  {
+   "id": 46,
+   "title": "Game8 – Duchess Remembrance quest guide (with images)",
+   "url": "https://game8.co/games/Elden-Ring-Nightreign/archives/525683"
+  },
+  {
+   "id": 47,
+   "title": "Game8 – Raider Remembrance quest guide (with images)",
+   "url": "https://game8.co/games/Elden-Ring-Nightreign/archives/525610"
+  },
+  {
+   "id": 48,
+   "title": "Game8 – Revenant Remembrance quest guide (with images)",
+   "url": "https://game8.co/games/Elden-Ring-Nightreign/archives/525617"
+  },
+  {
+   "id": 49,
+   "title": "Game8 – Recluse Remembrance quest guide (with images)",
+   "url": "https://game8.co/games/Elden-Ring-Nightreign/archives/525612"
+  },
+  {
+   "id": 50,
+   "title": "Game8 – Executor Remembrance quest guide (with images)",
+   "url": "https://game8.co/games/Elden-Ring-Nightreign/archives/525613"
+  },
+  {
+   "id": 51,
+   "title": "Game8 – Scholar Remembrance quest guide (with images)",
+   "url": "https://game8.co/games/Elden-Ring-Nightreign/archives/569320"
+  },
+  {
+   "id": 52,
+   "title": "Game8 – Undertaker Remembrance quest guide (with images)",
+   "url": "https://game8.co/games/Elden-Ring-Nightreign/archives/569317"
   }
  ],
  "gaps": [
